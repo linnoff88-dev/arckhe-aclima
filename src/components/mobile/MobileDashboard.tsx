@@ -28,11 +28,11 @@ const alertColors = {
 const STATE_NAME_TO_CODE: Record<string, StateCode> = {
   'Acre': 'AC', 'Alagoas': 'AL', 'Amapá': 'AP', 'Amazonas': 'AM',
   'Bahia': 'BA', 'Ceará': 'CE', 'Distrito Federal': 'DF', 'Espírito Santo': 'ES',
-  'Goiás': 'GO', 'Maranhão': 'MA', 'Mato Grosso': 'MT', 'Mato Grosso do Sul': 'MS',
+  'Goiás': 'GO', 'Maranhêo': 'MA', 'Mato Grosso': 'MT', 'Mato Grosso do Sul': 'MS',
   'Minas Gerais': 'MG', 'Pará': 'PA', 'Paraíba': 'PB', 'Paraná': 'PR',
   'Pernambuco': 'PE', 'Piauí': 'PI', 'Rio de Janeiro': 'RJ', 'Rio Grande do Norte': 'RN',
   'Rio Grande do Sul': 'RS', 'Rondônia': 'RO', 'Roraima': 'RR', 'Santa Catarina': 'SC',
-  'São Paulo': 'SP', 'Sergipe': 'SE', 'Tocantins': 'TO',
+  'Sêo Paulo': 'SP', 'Sergipe': 'SE', 'Tocantins': 'TO',
 }
 
 interface GeoResult {
@@ -126,7 +126,7 @@ export default function MobileDashboard() {
   const locationName = selectedCity
     ? `${selectedCity.name}`
     : geolocation.latitude
-    ? 'Sua localização'
+    ? 'Sua localizaçêo'
     : stateInfo?.capital || stateInfo?.name
 
   return (
@@ -332,7 +332,7 @@ export default function MobileDashboard() {
                   <div className={`inline-flex items-center gap-1.5 px-2 py-1 rounded-full text-xs mt-1 ${alertColors[selectedStation.alertLevel].light} ${alertColors[selectedStation.alertLevel].text}`}>
                     <div className={`w-2 h-2 rounded-full ${alertColors[selectedStation.alertLevel].bg}`} />
                     {selectedStation.alertLevel === 'normal' ? 'Normal' :
-                     selectedStation.alertLevel === 'attention' ? 'Atenção' :
+                     selectedStation.alertLevel === 'attention' ? 'Atençêo' :
                      selectedStation.alertLevel === 'alert' ? 'Alerta' : 'Severo'}
                   </div>
                 </div>
@@ -382,7 +382,7 @@ export default function MobileDashboard() {
 
               <div className="mt-4 p-3 bg-gray-50 rounded-xl">
                 <div className="text-xs text-gray-500">
-                  Última atualização: {formatTimeAgo(selectedStation.timestamp)}
+                  Última atualizaçêo: {formatTimeAgo(selectedStation.timestamp)}
                 </div>
               </div>
             </div>

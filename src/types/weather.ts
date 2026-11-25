@@ -1,21 +1,21 @@
 // Tipos para dados do INMET
 
 export interface INMETStation {
-  CD_ESTACAO: string      // Código da estação (ex: "A701")
-  DC_NOME: string         // Nome da estação
+  CD_ESTACAO: string      // Código da estaçêo (ex: "A701")
+  DC_NOME: string         // Nome da estaçêo
   SG_ESTADO: string       // Estado (ex: "SP")
   VL_LATITUDE: number     // Latitude
   VL_LONGITUDE: number    // Longitude
   VL_ALTITUDE: number     // Altitude
-  DT_INICIO_OPERACAO: string // Data início operação
+  DT_INICIO_OPERACAO: string // Data início operaçêo
   TP_ESTACAO: string      // Tipo (Automática/Convencional)
 }
 
 export interface INMETObservation {
-  CD_ESTACAO: string      // Código da estação
-  DT_MEDICAO: string      // Data da medição (YYYY-MM-DD)
-  HR_MEDICAO: string      // Hora da medição (HH:MM UTC)
-  DC_NOME: string         // Nome da estação
+  CD_ESTACAO: string      // Código da estaçêo
+  DT_MEDICAO: string      // Data da mediçêo (YYYY-MM-DD)
+  HR_MEDICAO: string      // Hora da mediçêo (HH:MM UTC)
+  DC_NOME: string         // Nome da estaçêo
   UF: string              // Estado
 
   // Temperatura
@@ -28,21 +28,21 @@ export interface INMETObservation {
   UMD_MAX: number | null  // Umidade máxima (%)
   UMD_MIN: number | null  // Umidade mínima (%)
 
-  // Precipitação
-  CHUVA: number | null    // Precipitação (mm)
+  // Precipitaçêo
+  CHUVA: number | null    // Precipitaçêo (mm)
 
   // Vento
-  VEN_DIR: number | null  // Direção do vento (graus)
+  VEN_DIR: number | null  // Direçêo do vento (graus)
   VEN_VEL: number | null  // Velocidade do vento (m/s)
   VEN_RAJ: number | null  // Rajada máxima (m/s)
 
-  // Pressão
-  PRE_INS: number | null  // Pressão instantânea (hPa)
-  PRE_MAX: number | null  // Pressão máxima (hPa)
-  PRE_MIN: number | null  // Pressão mínima (hPa)
+  // Pressêo
+  PRE_INS: number | null  // Pressêo instantânea (hPa)
+  PRE_MAX: number | null  // Pressêo máxima (hPa)
+  PRE_MIN: number | null  // Pressêo mínima (hPa)
 
-  // Radiação
-  RAD_GLO: number | null  // Radiação global (Kj/m²)
+  // Radiaçêo
+  RAD_GLO: number | null  // Radiaçêo global (Kj/m²)
 
   // Ponto de orvalho
   PTO_INS: number | null  // Ponto de orvalho instantâneo (°C)
@@ -138,12 +138,12 @@ export const BRAZILIAN_CAPITALS: Record<string, CapitalInfo> = {
   'brasilia': { name: 'Brasília', state: 'Distrito Federal', stateCode: 'DF', region: 'Centro-Oeste', latitude: -15.7801, longitude: -47.9292, stations: ['A001'] },
   'vitoria': { name: 'Vitória', state: 'Espírito Santo', stateCode: 'ES', region: 'Sudeste', latitude: -20.2976, longitude: -40.2958, stations: ['A612'] },
   'goiania': { name: 'Goiânia', state: 'Goiás', stateCode: 'GO', region: 'Centro-Oeste', latitude: -16.6869, longitude: -49.2648, stations: ['A002'] },
-  'sao-luis': { name: 'São Luís', state: 'Maranhão', stateCode: 'MA', region: 'Nordeste', latitude: -2.5307, longitude: -44.3068, stations: ['A203'] },
+  'sao-luis': { name: 'Sêo Luís', state: 'Maranhêo', stateCode: 'MA', region: 'Nordeste', latitude: -2.5307, longitude: -44.3068, stations: ['A203'] },
   'cuiaba': { name: 'Cuiabá', state: 'Mato Grosso', stateCode: 'MT', region: 'Centro-Oeste', latitude: -15.6014, longitude: -56.0979, stations: ['A901'] },
   'campo-grande': { name: 'Campo Grande', state: 'Mato Grosso do Sul', stateCode: 'MS', region: 'Centro-Oeste', latitude: -20.4697, longitude: -54.6201, stations: ['A702'] },
   'belo-horizonte': { name: 'Belo Horizonte', state: 'Minas Gerais', stateCode: 'MG', region: 'Sudeste', latitude: -19.9167, longitude: -43.9345, stations: ['A521'] },
   'belem': { name: 'Belém', state: 'Pará', stateCode: 'PA', region: 'Norte', latitude: -1.4558, longitude: -48.4902, stations: ['A201'] },
-  'joao-pessoa': { name: 'João Pessoa', state: 'Paraíba', stateCode: 'PB', region: 'Nordeste', latitude: -7.1195, longitude: -34.8450, stations: ['A320'] },
+  'joao-pessoa': { name: 'Joêo Pessoa', state: 'Paraíba', stateCode: 'PB', region: 'Nordeste', latitude: -7.1195, longitude: -34.8450, stations: ['A320'] },
   'curitiba': { name: 'Curitiba', state: 'Paraná', stateCode: 'PR', region: 'Sul', latitude: -25.4290, longitude: -49.2671, stations: ['A807'] },
   'recife': { name: 'Recife', state: 'Pernambuco', stateCode: 'PE', region: 'Nordeste', latitude: -8.0476, longitude: -34.8770, stations: ['A301'] },
   'teresina': { name: 'Teresina', state: 'Piauí', stateCode: 'PI', region: 'Nordeste', latitude: -5.0892, longitude: -42.8019, stations: ['A312'] },
@@ -153,12 +153,12 @@ export const BRAZILIAN_CAPITALS: Record<string, CapitalInfo> = {
   'porto-velho': { name: 'Porto Velho', state: 'Rondônia', stateCode: 'RO', region: 'Norte', latitude: -8.7612, longitude: -63.9004, stations: ['A103'] },
   'boa-vista': { name: 'Boa Vista', state: 'Roraima', stateCode: 'RR', region: 'Norte', latitude: 2.8235, longitude: -60.6758, stations: ['A135'] },
   'florianopolis': { name: 'Florianópolis', state: 'Santa Catarina', stateCode: 'SC', region: 'Sul', latitude: -27.5954, longitude: -48.5480, stations: ['A806'] },
-  'sao-paulo': { name: 'São Paulo', state: 'São Paulo', stateCode: 'SP', region: 'Sudeste', latitude: -23.5505, longitude: -46.6333, stations: ['A701', 'A713'] },
+  'sao-paulo': { name: 'Sêo Paulo', state: 'Sêo Paulo', stateCode: 'SP', region: 'Sudeste', latitude: -23.5505, longitude: -46.6333, stations: ['A701', 'A713'] },
   'aracaju': { name: 'Aracaju', state: 'Sergipe', stateCode: 'SE', region: 'Nordeste', latitude: -10.9472, longitude: -37.0731, stations: ['A409'] },
   'palmas': { name: 'Palmas', state: 'Tocantins', stateCode: 'TO', region: 'Norte', latitude: -10.2491, longitude: -48.3243, stations: ['A009'] },
 }
 
-// Mapeamento de código de estação para informações
+// Mapeamento de código de estaçêo para informações
 export const STATION_INFO: Record<string, { name: string; city: string; state: string }> = {
   // Norte
   'A104': { name: 'Rio Branco', city: 'Rio Branco', state: 'AC' },
@@ -173,8 +173,8 @@ export const STATION_INFO: Record<string, { name: string; city: string; state: s
   'A303': { name: 'Maceió', city: 'Maceió', state: 'AL' },
   'A401': { name: 'Salvador', city: 'Salvador', state: 'BA' },
   'A305': { name: 'Fortaleza', city: 'Fortaleza', state: 'CE' },
-  'A203': { name: 'São Luís', city: 'São Luís', state: 'MA' },
-  'A320': { name: 'João Pessoa', city: 'João Pessoa', state: 'PB' },
+  'A203': { name: 'Sêo Luís', city: 'Sêo Luís', state: 'MA' },
+  'A320': { name: 'Joêo Pessoa', city: 'Joêo Pessoa', state: 'PB' },
   'A301': { name: 'Recife', city: 'Recife', state: 'PE' },
   'A312': { name: 'Teresina', city: 'Teresina', state: 'PI' },
   'A304': { name: 'Natal', city: 'Natal', state: 'RN' },
@@ -191,8 +191,8 @@ export const STATION_INFO: Record<string, { name: string; city: string; state: s
   'A521': { name: 'Belo Horizonte - Pampulha', city: 'Belo Horizonte', state: 'MG' },
   'A652': { name: 'Rio de Janeiro - Forte de Copacabana', city: 'Rio de Janeiro', state: 'RJ' },
   'A621': { name: 'Rio de Janeiro - Vila Militar', city: 'Rio de Janeiro', state: 'RJ' },
-  'A701': { name: 'São Paulo - Mirante de Santana', city: 'São Paulo', state: 'SP' },
-  'A713': { name: 'São Paulo - Interlagos', city: 'São Paulo', state: 'SP' },
+  'A701': { name: 'Sêo Paulo - Mirante de Santana', city: 'Sêo Paulo', state: 'SP' },
+  'A713': { name: 'Sêo Paulo - Interlagos', city: 'Sêo Paulo', state: 'SP' },
 
   // Sul
   'A807': { name: 'Curitiba', city: 'Curitiba', state: 'PR' },
@@ -224,12 +224,12 @@ export const BRAZILIAN_STATES: Record<string, StateInfo> = {
   'DF': { name: 'Distrito Federal', code: 'DF', region: 'Centro-Oeste', capital: 'Brasília' },
   'ES': { name: 'Espírito Santo', code: 'ES', region: 'Sudeste', capital: 'Vitória' },
   'GO': { name: 'Goiás', code: 'GO', region: 'Centro-Oeste', capital: 'Goiânia' },
-  'MA': { name: 'Maranhão', code: 'MA', region: 'Nordeste', capital: 'São Luís' },
+  'MA': { name: 'Maranhêo', code: 'MA', region: 'Nordeste', capital: 'Sêo Luís' },
   'MT': { name: 'Mato Grosso', code: 'MT', region: 'Centro-Oeste', capital: 'Cuiabá' },
   'MS': { name: 'Mato Grosso do Sul', code: 'MS', region: 'Centro-Oeste', capital: 'Campo Grande' },
   'MG': { name: 'Minas Gerais', code: 'MG', region: 'Sudeste', capital: 'Belo Horizonte' },
   'PA': { name: 'Pará', code: 'PA', region: 'Norte', capital: 'Belém' },
-  'PB': { name: 'Paraíba', code: 'PB', region: 'Nordeste', capital: 'João Pessoa' },
+  'PB': { name: 'Paraíba', code: 'PB', region: 'Nordeste', capital: 'Joêo Pessoa' },
   'PR': { name: 'Paraná', code: 'PR', region: 'Sul', capital: 'Curitiba' },
   'PE': { name: 'Pernambuco', code: 'PE', region: 'Nordeste', capital: 'Recife' },
   'PI': { name: 'Piauí', code: 'PI', region: 'Nordeste', capital: 'Teresina' },
@@ -239,7 +239,7 @@ export const BRAZILIAN_STATES: Record<string, StateInfo> = {
   'RO': { name: 'Rondônia', code: 'RO', region: 'Norte', capital: 'Porto Velho' },
   'RR': { name: 'Roraima', code: 'RR', region: 'Norte', capital: 'Boa Vista' },
   'SC': { name: 'Santa Catarina', code: 'SC', region: 'Sul', capital: 'Florianópolis' },
-  'SP': { name: 'São Paulo', code: 'SP', region: 'Sudeste', capital: 'São Paulo' },
+  'SP': { name: 'Sêo Paulo', code: 'SP', region: 'Sudeste', capital: 'Sêo Paulo' },
   'SE': { name: 'Sergipe', code: 'SE', region: 'Nordeste', capital: 'Aracaju' },
   'TO': { name: 'Tocantins', code: 'TO', region: 'Norte', capital: 'Palmas' },
 }

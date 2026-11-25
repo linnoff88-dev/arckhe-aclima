@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 
 const INMET_API_BASE = 'https://apitempo.inmet.gov.br'
 
-// Cache simples em memória (em produção, usar Redis)
+// Cache simples em memória (em produçêo, usar Redis)
 let stationsCache: { data: any; timestamp: number } | null = null
 const CACHE_TTL = 60 * 60 * 1000 // 1 hora
 

@@ -1,18 +1,18 @@
-# AClima - Integração com APIs
+# AClima - Integraçêo com APIs
 
-## Visão Geral
+## Visêo Geral
 
-Este documento descreve a integração do AClima com as APIs de dados meteorológicos do INMET (Instituto Nacional de Meteorologia).
+Este documento descreve a integraçêo do AClima com as APIs de dados meteorológicos do INMET (Instituto Nacional de Meteorologia).
 
 **Data:** 2024-12-28
-**Status:** Implementado e em produção
+**Status:** Implementado e em produçêo
 **URL:** https://aclima.vercel.app
 
 ---
 
 ## APIs Configuradas
 
-| Endpoint | Fonte | Atualização | Descrição |
+| Endpoint | Fonte | Atualizaçêo | Descriçêo |
 |----------|-------|-------------|-----------|
 | `/api/weather` | INMET | 5 min | Dados das estações automáticas |
 | `/api/alerts` | INMET + Calculado | 10 min | Alertas meteorológicos |
@@ -26,12 +26,12 @@ https://apitempo.inmet.gov.br/estacao/{data_inicio}/{data_fim}/{codigo_estacao}
 ```
 
 **Dados retornados:**
-- Precipitação (atual, 30min, 1h, 24h)
+- Precipitaçêo (atual, 30min, 1h, 24h)
 - Temperatura (atual, mín, máx)
 - Umidade (atual, mín, máx)
-- Vento (velocidade, direção, rajada)
-- Pressão atmosférica
-- Status da estação (online, delayed, offline)
+- Vento (velocidade, direçêo, rajada)
+- Pressêo atmosférica
+- Status da estaçêo (online, delayed, offline)
 - Nível de alerta calculado
 
 **Exemplo de resposta:**
@@ -41,7 +41,7 @@ https://apitempo.inmet.gov.br/estacao/{data_inicio}/{data_fim}/{codigo_estacao}
   "data": [
     {
       "stationId": "A701",
-      "stationName": "São Paulo - Mirante de Santana",
+      "stationName": "Sêo Paulo - Mirante de Santana",
       "state": "SP",
       "coordinates": { "lat": -23.5, "lng": -46.6 },
       "timestamp": "2024-12-28T15:00:00Z",
@@ -67,7 +67,7 @@ https://apitempo.inmet.gov.br/estacao/{data_inicio}/{data_fim}/{codigo_estacao}
 
 **Fontes de dados:**
 1. Endpoint de avisos do INMET (quando disponível)
-2. Cálculo automático baseado nos limiares de precipitação
+2. Cálculo automático baseado nos limiares de precipitaçêo
 
 **Exemplo de resposta:**
 ```json
@@ -76,7 +76,7 @@ https://apitempo.inmet.gov.br/estacao/{data_inicio}/{data_fim}/{codigo_estacao}
   "data": [
     {
       "id": "gen-A701",
-      "region": "São Paulo - Mirante de Santana",
+      "region": "Sêo Paulo - Mirante de Santana",
       "level": "attention",
       "type": "rain",
       "message": "Chuva moderada: 12mm na última hora. Monitorando.",
@@ -102,12 +102,12 @@ Lista todas as estações automáticas do INMET nos estados monitorados (SP, RJ,
 
 ## Estações Monitoradas
 
-### Configuração Atual
+### Configuraçêo Atual
 
-| Código | Estação | Cidade | Zona |
+| Código | Estaçêo | Cidade | Zona |
 |--------|---------|--------|------|
-| A701 | Mirante de Santana | São Paulo | Centro |
-| A713 | Interlagos | São Paulo | Zona Sul |
+| A701 | Mirante de Santana | Sêo Paulo | Centro |
+| A713 | Interlagos | Sêo Paulo | Zona Sul |
 | A728 | Santo André | Santo André | ABC |
 | A736 | Guarulhos | Guarulhos | Norte |
 | A755 | Osasco | Osasco | Oeste |
@@ -122,10 +122,10 @@ Edite o arquivo `src/types/weather.ts`:
 
 ```typescript
 export const MONITORED_STATIONS = {
-  'A701': { name: 'São Paulo - Mirante de Santana', city: 'São Paulo', zone: 'Centro' },
-  'A713': { name: 'São Paulo - Interlagos', city: 'São Paulo', zone: 'Zona Sul' },
+  'A701': { name: 'Sêo Paulo - Mirante de Santana', city: 'Sêo Paulo', zone: 'Centro' },
+  'A713': { name: 'Sêo Paulo - Interlagos', city: 'Sêo Paulo', zone: 'Zona Sul' },
   // Adicione novas estações aqui:
-  'XXXX': { name: 'Nome da Estação', city: 'Cidade', zone: 'Região' },
+  'XXXX': { name: 'Nome da Estaçêo', city: 'Cidade', zone: 'Regiêo' },
 }
 ```
 
@@ -136,16 +136,16 @@ Para encontrar códigos de estações, consulte:
 
 ## Regras de Alertas
 
-### Limiares de Precipitação
+### Limiares de Precipitaçêo
 
-| Condição | Nível | Cor | Ação |
+| Condiçêo | Nível | Cor | Açêo |
 |----------|-------|-----|------|
-| < 10mm/1h | Normal | Verde | Monitoramento padrão |
-| ≥ 10mm/1h | Atenção | Amarelo | Alerta interno |
-| ≥ 20mm/1h | Alerta | Laranja | Notificação |
-| ≥ 30mm/1h ou ≥ 50mm/24h | Severo | Vermelho | Ação imediata |
+| < 10mm/1h | Normal | Verde | Monitoramento padrêo |
+| ≥ 10mm/1h | Atençêo | Amarelo | Alerta interno |
+| ≥ 20mm/1h | Alerta | Laranja | Notificaçêo |
+| ≥ 30mm/1h ou ≥ 50mm/24h | Severo | Vermelho | Açêo imediata |
 
-### Implementação
+### Implementaçêo
 
 ```typescript
 function calculateAlertLevel(rain1h: number, rain24h: number) {
@@ -173,7 +173,7 @@ src/
 ├── hooks/
 │   └── useWeather.ts      # Hooks com auto-refresh
 └── types/
-    └── weather.ts         # Tipos TypeScript e configuração de estações
+    └── weather.ts         # Tipos TypeScript e configuraçêo de estações
 ```
 
 ### Hooks Disponíveis
@@ -204,7 +204,7 @@ const { data, loading } = useStations()
 ### Fallback
 
 - Se a API do INMET falhar, o sistema retorna dados do cache (mesmo que antigos)
-- Dados em cache antigo são marcados como `stale: true`
+- Dados em cache antigo sêo marcados como `stale: true`
 - O frontend mostra indicador de "dados atrasados" quando necessário
 
 ---
@@ -215,21 +215,21 @@ const { data, loading } = useStations()
 
 - **Site:** https://portal.inmet.gov.br
 - **API Tempo:** https://apitempo.inmet.gov.br
-- **API Previsão:** https://apiprevmet3.inmet.gov.br
+- **API Previsêo:** https://apiprevmet3.inmet.gov.br
 - **Catálogo de Estações:** https://portal.inmet.gov.br/paginas/catalogoaut
 
 ### CEMADEN (Centro Nacional de Monitoramento e Alertas de Desastres Naturais)
 
 - **Site:** https://www.gov.br/cemaden/pt-br
 - **Mapa Interativo:** https://mapainterativo.cemaden.gov.br
-- **Observação:** CEMADEN não possui API pública documentada. Dados disponíveis via download manual no Mapa Interativo.
+- **Observaçêo:** CEMADEN nêo possui API pública documentada. Dados disponíveis via download manual no Mapa Interativo.
 
 ---
 
 ## Limitações Conhecidas
 
 1. **API INMET:**
-   - Limite de consulta: máximo 6 meses por requisição
+   - Limite de consulta: máximo 6 meses por requisiçêo
    - Dados em UTC (necessário converter para horário de Brasília: -3h)
    - Valores "9999", "Null" ou vazios indicam falha no sensor
 
@@ -238,7 +238,7 @@ const { data, loading } = useStations()
    - Dados disponíveis apenas via download manual
 
 3. **Alertas:**
-   - Endpoint de avisos ativos do INMET pode não estar sempre disponível
+   - Endpoint de avisos ativos do INMET pode nêo estar sempre disponível
    - Sistema gera alertas calculados como fallback
 
 ---
@@ -254,4 +254,4 @@ const { data, loading } = useStations()
 ---
 
 *Documento gerado em: 2024-12-28*
-*Versão: 1.0*
+*Versêo: 1.0*

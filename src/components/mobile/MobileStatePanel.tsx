@@ -182,7 +182,7 @@ export default function MobileStatePanel() {
               <div className="text-2xl font-bold text-yellow-700">
                 {weatherData.filter(w => w.alertLevel === 'attention').length}
               </div>
-              <div className="text-xs text-yellow-600">Atenção</div>
+              <div className="text-xs text-yellow-600">Atençêo</div>
             </div>
           </div>
 
@@ -302,7 +302,7 @@ export default function MobileStatePanel() {
                   <div className={`inline-flex items-center gap-1.5 px-2 py-1 rounded-full text-xs mt-1 ${alertColors[selectedStation.alertLevel].light} ${alertColors[selectedStation.alertLevel].text}`}>
                     <div className={`w-2 h-2 rounded-full ${alertColors[selectedStation.alertLevel].bg}`} />
                     {selectedStation.alertLevel === 'normal' ? 'Normal' :
-                     selectedStation.alertLevel === 'attention' ? 'Atenção' :
+                     selectedStation.alertLevel === 'attention' ? 'Atençêo' :
                      selectedStation.alertLevel === 'alert' ? 'Alerta' : 'Severo'}
                   </div>
                 </div>
@@ -350,13 +350,13 @@ export default function MobileStatePanel() {
                 <div className="bg-purple-50 rounded-xl p-3">
                   <Gauge className="h-5 w-5 text-purple-500 mb-1" />
                   <div className="text-xl font-bold text-gray-900">{selectedStation.pressure} hPa</div>
-                  <div className="text-xs text-gray-500">Pressão</div>
+                  <div className="text-xs text-gray-500">Pressêo</div>
                 </div>
               </div>
 
               <div className="mt-4 p-3 bg-gray-50 rounded-xl">
                 <div className="text-xs text-gray-500">
-                  Última atualização: {formatTimeAgo(selectedStation.timestamp)}
+                  Última atualizaçêo: {formatTimeAgo(selectedStation.timestamp)}
                 </div>
                 <div className="text-xs text-gray-400 mt-1">
                   ID: {selectedStation.stationId}

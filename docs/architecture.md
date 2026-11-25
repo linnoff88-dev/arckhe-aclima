@@ -1,6 +1,6 @@
 # AClima - Documento de Arquitetura
 
-## 1. Visão Geral da Arquitetura
+## 1. Visêo Geral da Arquitetura
 
 ### 1.1 Diagrama de Alto Nível
 
@@ -16,12 +16,12 @@
                              │
                              ▼
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                         CAMADA DE INGESTÃO                              │
+│                         CAMADA DE INGESTêO                              │
 │  ┌────────────────────────────────────────────────────────────────┐    │
 │  │                    Data Ingestion Service                       │    │
 │  │  • Coleta periódica de APIs                                     │    │
-│  │  • Normalização de formatos                                     │    │
-│  │  • Validação de dados                                           │    │
+│  │  • Normalizaçêo de formatos                                     │    │
+│  │  • Validaçêo de dados                                           │    │
 │  └─────────────────────────────┬──────────────────────────────────┘    │
 └────────────────────────────────┼────────────────────────────────────────┘
                                  │
@@ -41,16 +41,16 @@
 │  │                     API Server (Next.js)                        │    │
 │  │  • REST endpoints                                               │    │
 │  │  • WebSocket/SSE para tempo real                               │    │
-│  │  • Autenticação                                                 │    │
+│  │  • Autenticaçêo                                                 │    │
 │  └─────────────────────────────┬──────────────────────────────────┘    │
 └────────────────────────────────┼────────────────────────────────────────┘
                                  │
                                  ▼
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                         CAMADA DE APRESENTAÇÃO                          │
+│                         CAMADA DE APRESENTAÇêO                          │
 │  ┌────────────────────────────────────────────────────────────────┐    │
 │  │                   Next.js Frontend (Vercel)                     │    │
-│  │  • Dashboard de Situação                                        │    │
+│  │  • Dashboard de Situaçêo                                        │    │
 │  │  • Painel de Alertas                                            │    │
 │  │  • Painel de Estações                                           │    │
 │  └────────────────────────────────────────────────────────────────┘    │
@@ -61,7 +61,7 @@
 
 ### 2.1 Frontend
 
-| Tecnologia | Versão | Justificativa |
+| Tecnologia | Versêo | Justificativa |
 |------------|--------|---------------|
 | **Next.js** | 14.x | Framework React com SSR, API routes, otimizado para Vercel |
 | **React** | 18.x | Biblioteca UI com hooks e concurrent features |
@@ -71,7 +71,7 @@
 
 ### 2.2 Backend (Fase 2)
 
-| Tecnologia | Versão | Justificativa |
+| Tecnologia | Versêo | Justificativa |
 |------------|--------|---------------|
 | **Next.js API Routes** | 14.x | Serverless functions integradas |
 | **PostgreSQL** | 15.x | Banco relacional robusto para dados históricos |
@@ -92,7 +92,7 @@
 aclima/
 ├── .bmad-core/              # BMad Method core files
 ├── .claude/                 # Claude Code configuration
-├── docs/                    # Documentação do projeto
+├── docs/                    # Documentaçêo do projeto
 │   ├── prd.md              # Product Requirements Document
 │   ├── architecture.md     # Este documento
 │   ├── prd/                # PRD shards (se necessário)
@@ -126,7 +126,7 @@ aclima/
 
 ### 4.1 Nomenclatura
 
-| Tipo | Padrão | Exemplo |
+| Tipo | Padrêo | Exemplo |
 |------|--------|---------|
 | Componentes | PascalCase | `StatusCard.tsx` |
 | Hooks | camelCase com "use" | `useWeatherData.ts` |
@@ -193,10 +193,10 @@ const STATUS_COLORS = {
 ### 5.1 MVP (Dados Mockados)
 
 ```
-Componente → Dados hardcoded → Renderização
+Componente → Dados hardcoded → Renderizaçêo
 ```
 
-### 5.2 Produção (Futuro)
+### 5.2 Produçêo (Futuro)
 
 ```
 Fontes Externas → Ingestion Service → Redis (cache) → API Route → Frontend
@@ -214,13 +214,13 @@ Backend → WebSocket/SSE → React State → UI Update
 
 ### 6.1 Endpoints Planejados
 
-| Método | Endpoint | Descrição |
+| Método | Endpoint | Descriçêo |
 |--------|----------|-----------|
 | GET | `/api/weather/current` | Dados atuais de todas regiões |
-| GET | `/api/weather/region/:id` | Dados de região específica |
+| GET | `/api/weather/region/:id` | Dados de regiêo específica |
 | GET | `/api/alerts` | Lista de alertas ativos |
 | GET | `/api/stations` | Status das estações |
-| GET | `/api/history/:region` | Histórico de precipitação |
+| GET | `/api/history/:region` | Histórico de precipitaçêo |
 
 ### 6.2 Formato de Resposta
 
@@ -238,7 +238,7 @@ Backend → WebSocket/SSE → React State → UI Update
 
 ## 7. Modelo de Dados
 
-### 7.1 Região
+### 7.1 Regiêo
 
 ```typescript
 interface Region {
@@ -271,7 +271,7 @@ interface Alert {
 }
 ```
 
-### 7.3 Estação
+### 7.3 Estaçêo
 
 ```typescript
 interface Station {
@@ -296,13 +296,13 @@ interface Station {
 
 ### 8.1 Frontend
 - CSP headers configurados
-- Sanitização de inputs
+- Sanitizaçêo de inputs
 - HTTPS obrigatório
 
 ### 8.2 API (Fase 2)
 - Rate limiting
-- Autenticação JWT para rotas protegidas
-- Validação de entrada com Zod
+- Autenticaçêo JWT para rotas protegidas
+- Validaçêo de entrada com Zod
 
 ### 8.3 Dados
 - Sem dados pessoais no MVP
@@ -334,4 +334,4 @@ NEXT_PUBLIC_MAP_API_KEY=
 ---
 
 *Documento criado em: 2024-12-28*
-*Versão: 1.0*
+*Versêo: 1.0*

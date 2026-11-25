@@ -53,7 +53,7 @@ export default function MobileHistorico() {
   )
   const capitalCoords = capitalEntry
     ? { lat: capitalEntry.latitude, lng: capitalEntry.longitude }
-    : { lat: -23.5505, lng: -46.6333 } // São Paulo default
+    : { lat: -23.5505, lng: -46.6333 } // Sêo Paulo default
 
   // Buscar dados históricos
   useEffect(() => {
@@ -220,7 +220,7 @@ export default function MobileHistorico() {
           {/* Chart */}
           <div className="bg-white rounded-xl shadow-sm p-4">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="font-semibold text-gray-900">Precipitação por Dia</h3>
+              <h3 className="font-semibold text-gray-900">Precipitaçêo por Dia</h3>
               <span className="text-xs text-green-600 bg-green-50 px-2 py-1 rounded">Dados reais</span>
             </div>
             <div className="h-40 flex items-end justify-between gap-2">

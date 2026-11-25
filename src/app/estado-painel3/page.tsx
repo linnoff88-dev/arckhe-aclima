@@ -51,7 +51,7 @@ function EstadoPainel3Content() {
     ? { lat: capitalEntry.latitude, lng: capitalEntry.longitude }
     : { lat: -15.7801, lng: -47.9292 }
 
-  // Encontrar estação da capital
+  // Encontrar estaçêo da capital
   const capitalStation = weatherData.find(w =>
     w.stationName.toLowerCase().includes(stateInfo?.capital?.toLowerCase() || '')
   )
@@ -67,12 +67,12 @@ function EstadoPainel3Content() {
   const delayedCount = weatherData.filter(s => s.status === 'delayed').length
   const offlineCount = weatherData.filter(s => s.status === 'offline').length
 
-  // Estação selecionada
+  // Estaçêo selecionada
   const station = selectedStation
     ? weatherData.find(s => s.stationId === selectedStation)
     : weatherData[0]
 
-  // Mapear status da estação
+  // Mapear status da estaçêo
   const getStationStatus = (status: string): SensorStatus => {
     if (status === 'online') return 'online'
     if (status === 'delayed') return 'warning'
@@ -86,7 +86,7 @@ function EstadoPainel3Content() {
         <div>
           <div className="flex items-center gap-3 mb-1">
             <h1 className="text-xl font-bold text-gray-900">
-              Estado: Estação Climática
+              Estado: Estaçêo Climática
             </h1>
             <StateSelector
               selectedState={selectedState}
@@ -160,7 +160,7 @@ function EstadoPainel3Content() {
             <div className="flex-1 overflow-auto">
               {weatherData.length === 0 ? (
                 <div className="p-4 text-center text-gray-500">
-                  <p>Nenhuma estação encontrada</p>
+                  <p>Nenhuma estaçêo encontrada</p>
                 </div>
               ) : (
                 weatherData.map((s) => {
@@ -202,7 +202,7 @@ function EstadoPainel3Content() {
           <div className="col-span-6 flex flex-col gap-4">
             {station ? (
               <>
-                {/* Header da estação selecionada */}
+                {/* Header da estaçêo selecionada */}
                 <div className="bg-white rounded-lg shadow-sm border p-4">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
@@ -211,7 +211,7 @@ function EstadoPainel3Content() {
                       </div>
                       <div>
                         <h3 className="font-bold text-lg">{station.stationName}</h3>
-                        <p className="text-sm text-gray-500">{station.stationId} • Estação INMET</p>
+                        <p className="text-sm text-gray-500">{station.stationId} • Estaçêo INMET</p>
                       </div>
                     </div>
                     <div className="flex items-center gap-4">
@@ -220,7 +220,7 @@ function EstadoPainel3Content() {
                           <Clock className="h-4 w-4 text-gray-400" />
                           <span className="font-medium">{formatTimeAgo(station.timestamp)}</span>
                         </div>
-                        <p className="text-xs text-gray-400">Atualização</p>
+                        <p className="text-xs text-gray-400">Atualizaçêo</p>
                       </div>
                     </div>
                   </div>
@@ -228,12 +228,12 @@ function EstadoPainel3Content() {
 
                 {/* Grid de Sensores */}
                 <div className="grid grid-cols-3 gap-3">
-                  {/* Precipitação */}
+                  {/* Precipitaçêo */}
                   <div className="bg-white rounded-lg shadow-sm border p-4">
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-2">
                         <Droplets className="h-5 w-5 text-blue-500" />
-                        <span className="text-sm font-medium text-gray-700">Precipitação</span>
+                        <span className="text-sm font-medium text-gray-700">Precipitaçêo</span>
                       </div>
                       <div className={`p-1 rounded ${statusConfig[getStationStatus(station.status)].bg}`}>
                         <CheckCircle className={`h-3 w-3 ${statusConfig[getStationStatus(station.status)].color}`} />
@@ -312,12 +312,12 @@ function EstadoPainel3Content() {
                     </div>
                   </div>
 
-                  {/* Pressão */}
+                  {/* Pressêo */}
                   <div className="bg-white rounded-lg shadow-sm border p-4">
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-2">
                         <Gauge className="h-5 w-5 text-purple-500" />
-                        <span className="text-sm font-medium text-gray-700">Pressão</span>
+                        <span className="text-sm font-medium text-gray-700">Pressêo</span>
                       </div>
                       <div className={`p-1 rounded ${statusConfig[getStationStatus(station.status)].bg}`}>
                         <CheckCircle className={`h-3 w-3 ${statusConfig[getStationStatus(station.status)].color}`} />
@@ -356,7 +356,7 @@ function EstadoPainel3Content() {
                       }`}>
                         {station.alertLevel === 'severe' ? 'SEVERO' :
                          station.alertLevel === 'alert' ? 'ALERTA' :
-                         station.alertLevel === 'attention' ? 'ATENÇÃO' : 'NORMAL'}
+                         station.alertLevel === 'attention' ? 'ATENÇêO' : 'NORMAL'}
                       </span>
                     </div>
                   </div>
@@ -364,7 +364,7 @@ function EstadoPainel3Content() {
               </>
             ) : (
               <div className="flex-1 flex items-center justify-center bg-white rounded-lg shadow-sm border">
-                <p className="text-gray-500">Selecione uma estação</p>
+                <p className="text-gray-500">Selecione uma estaçêo</p>
               </div>
             )}
           </div>
@@ -482,15 +482,15 @@ function EstadoPainel3Content() {
         </div>
       )}
 
-      {/* Mapas de Previsão - Seção Final */}
+      {/* Mapas de Previsêo - Seçêo Final */}
       {weatherData.length > 0 && (
         <div className="mt-4 bg-white rounded-xl shadow-sm overflow-hidden">
           <div className="p-4 border-b bg-gradient-to-r from-blue-50 to-indigo-50">
             <h2 className="text-lg font-semibold text-gray-900">
-              Mapas de Previsão - {stateInfo?.name}
+              Mapas de Previsêo - {stateInfo?.name}
             </h2>
             <p className="text-sm text-gray-500 mt-1">
-              Radar de precipitação e camadas meteorológicas em tempo real
+              Radar de precipitaçêo e camadas meteorológicas em tempo real
             </p>
           </div>
           <div className="p-4">
@@ -504,7 +504,7 @@ function EstadoPainel3Content() {
 
       {/* Footer */}
       <div className="mt-4 text-center text-xs text-gray-500">
-        Fonte: Estações INMET + Open-Meteo API | Atualização a cada 5 minutos
+        Fonte: Estações INMET + Open-Meteo API | Atualizaçêo a cada 5 minutos
       </div>
     </div>
   )

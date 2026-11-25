@@ -5,22 +5,22 @@ Monitorar em tempo real o estado hidrológico e os níveis de risco associados a
 
 ## Público-alvo
 - Defesa Civil
-- Gestão de crise
+- Gestêo de crise
 - Autoridades operacionais
 
 ## Componentes Principais
 ### Mapa de Status
 - Pontos coloridos por nível de risco
-- Identificação rápida de áreas críticas
+- Identificaçêo rápida de áreas críticas
 
 ### Painel de Detalhes
-- Região afetada
+- Regiêo afetada
 - Tipo de alerta
 - Horário e fonte do dado
 
 ### Indicadores Agregados
 - Quantidade de alertas ativos
-- Distribuição por nível (atenção, alerta, severo)
+- Distribuiçêo por nível (atençêo, alerta, severo)
 
 ## Uso no AClima
-Painel estratégico para coordenação de resposta e priorização de ações.
+Painel estratégico para coordenaçêo de resposta e priorizaçêo de ações.

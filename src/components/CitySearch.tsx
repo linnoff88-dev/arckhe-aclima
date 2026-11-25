@@ -60,7 +60,7 @@ export default function CitySearch({ onLocationSelect }: CitySearchProps) {
         setResults(data.results)
       } else {
         setResults([])
-        setError(data.error || 'Cidade não encontrada')
+        setError(data.error || 'Cidade nêo encontrada')
       }
     } catch (err) {
       setError('Erro ao buscar cidade')
@@ -95,7 +95,7 @@ export default function CitySearch({ onLocationSelect }: CitySearchProps) {
         setWeather(weatherData)
         onLocationSelect?.(location, weatherData)
       } else {
-        setError('Dados meteorológicos não disponíveis')
+        setError('Dados meteorológicos nêo disponíveis')
       }
     } catch (err) {
       setError('Erro ao buscar dados meteorológicos')
@@ -189,7 +189,7 @@ export default function CitySearch({ onLocationSelect }: CitySearchProps) {
           </div>
         )}
 
-        {/* Localização selecionada */}
+        {/* Localizaçêo selecionada */}
         {selectedLocation && (
           <div className="mt-4">
             <div className="flex items-center justify-between mb-3">

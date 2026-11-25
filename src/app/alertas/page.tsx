@@ -23,8 +23,8 @@ const alertConfig: Record<AlertLevel, {
     color: 'text-yellow-600',
     bg: 'bg-yellow-50',
     border: 'border-yellow-200',
-    label: 'Atenção',
-    action: 'Acompanhar evolução'
+    label: 'Atençêo',
+    action: 'Acompanhar evoluçêo'
   },
   alert: {
     icon: AlertTriangle,
@@ -40,7 +40,7 @@ const alertConfig: Record<AlertLevel, {
     bg: 'bg-red-50',
     border: 'border-red-200',
     label: 'Severo',
-    action: 'Ação imediata necessária'
+    action: 'Açêo imediata necessária'
   },
 }
 
@@ -52,9 +52,9 @@ function getAlertMessage(level: AlertLevel, rain1h: number, rain24h: number): st
     return `Chuva muito intensa: ${rain1h}mm/h. Risco de alagamentos e deslizamentos.`
   }
   if (level === 'alert') {
-    return `Chuva intensa: ${rain1h}mm na última hora. Monitorar evolução.`
+    return `Chuva intensa: ${rain1h}mm na última hora. Monitorar evoluçêo.`
   }
-  return `Chuva moderada: ${rain1h}mm na última hora. Situação sob controle.`
+  return `Chuva moderada: ${rain1h}mm na última hora. Situaçêo sob controle.`
 }
 
 function AlertasContent() {
@@ -144,7 +144,7 @@ function AlertasContent() {
             <option value="all">Todos os níveis</option>
             <option value="severe">Severos</option>
             <option value="alert">Alertas</option>
-            <option value="attention">Atenção</option>
+            <option value="attention">Atençêo</option>
           </select>
           <button
             onClick={() => refetch()}
@@ -182,7 +182,7 @@ function AlertasContent() {
             <AlertCircle className="h-8 w-8 text-yellow-600" />
             <div>
               <div className="text-3xl font-bold text-yellow-700">{attentionCount}</div>
-              <div className="text-sm text-yellow-600">Em Atenção</div>
+              <div className="text-sm text-yellow-600">Em Atençêo</div>
             </div>
           </div>
         </div>
@@ -199,7 +199,7 @@ function AlertasContent() {
               Nenhum alerta ativo
             </h3>
             <p className="text-green-600">
-              Todas as estações em {capitalInfo.name} estão com condições normais.
+              Todas as estações em {capitalInfo.name} estêo com condições normais.
             </p>
           </div>
         ) : (

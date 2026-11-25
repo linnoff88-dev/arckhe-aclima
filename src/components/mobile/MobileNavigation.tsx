@@ -101,8 +101,8 @@ export default function MobileNavigation() {
                       <Calendar className="h-5 w-5 text-green-600" />
                     </div>
                     <div>
-                      <div className="font-medium text-gray-900">Previsão 7 Dias</div>
-                      <div className="text-sm text-gray-500">Previsão semanal com mapas</div>
+                      <div className="font-medium text-gray-900">Previsêo 7 Dias</div>
+                      <div className="text-sm text-gray-500">Previsêo semanal com mapas</div>
                     </div>
                   </Link>
 
@@ -115,8 +115,8 @@ export default function MobileNavigation() {
                       <CalendarDays className="h-5 w-5 text-blue-600" />
                     </div>
                     <div>
-                      <div className="font-medium text-gray-900">Previsão 16 Dias</div>
-                      <div className="text-sm text-gray-500">Previsão estendida</div>
+                      <div className="font-medium text-gray-900">Previsêo 16 Dias</div>
+                      <div className="text-sm text-gray-500">Previsêo estendida</div>
                     </div>
                   </Link>
 
@@ -152,7 +152,7 @@ export default function MobileNavigation() {
                     </div>
                     <div>
                       <div className="font-medium text-gray-900">Painel Estado 1</div>
-                      <div className="text-sm text-gray-500">Visão detalhada</div>
+                      <div className="text-sm text-gray-500">Visêo detalhada</div>
                     </div>
                   </Link>
 

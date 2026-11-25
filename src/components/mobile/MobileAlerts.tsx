@@ -33,9 +33,9 @@ function getAlertMessage(level: AlertLevel, rain1h: number, rain24h: number): st
     return `Chuva muito intensa: ${rain1h}mm/h. Risco de alagamentos.`
   }
   if (level === 'alert') {
-    return `Chuva intensa: ${rain1h}mm na última hora. Monitorar evolução.`
+    return `Chuva intensa: ${rain1h}mm na última hora. Monitorar evoluçêo.`
   }
-  return `Chuva moderada: ${rain1h}mm na última hora. Situação sob controle.`
+  return `Chuva moderada: ${rain1h}mm na última hora. Situaçêo sob controle.`
 }
 
 export default function MobileAlerts() {
@@ -119,7 +119,7 @@ export default function MobileAlerts() {
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-3 text-center">
               <AlertCircle className="h-6 w-6 text-yellow-600 mx-auto mb-1" />
               <div className="text-2xl font-bold text-yellow-700">{attentionCount}</div>
-              <div className="text-xs text-yellow-600">Atenção</div>
+              <div className="text-xs text-yellow-600">Atençêo</div>
             </div>
           </div>
 
@@ -133,7 +133,7 @@ export default function MobileAlerts() {
                 Nenhum alerta ativo
               </h3>
               <p className="text-green-600 text-sm">
-                Todas as estações em {stateInfo?.name} estão com condições normais.
+                Todas as estações em {stateInfo?.name} estêo com condições normais.
               </p>
             </div>
           ) : (
@@ -157,7 +157,7 @@ export default function MobileAlerts() {
                       <div className="flex-1 text-left">
                         <div className="flex items-center justify-between">
                           <span className={`text-xs font-bold px-1.5 py-0.5 rounded ${colors.light} ${colors.text} border ${colors.border}`}>
-                            {level === 'severe' ? 'SEVERO' : level === 'alert' ? 'ALERTA' : 'ATENÇÃO'}
+                            {level === 'severe' ? 'SEVERO' : level === 'alert' ? 'ALERTA' : 'ATENÇêO'}
                           </span>
                           <span className="text-xs text-gray-400">{formatTimeAgo(station.timestamp)}</span>
                         </div>
@@ -233,7 +233,7 @@ export default function MobileAlerts() {
                   <div className={`inline-flex items-center gap-1.5 px-2 py-1 rounded-full text-xs mt-1 ${alertColors[selectedStation.alertLevel as AlertLevel]?.light || 'bg-green-50'} ${alertColors[selectedStation.alertLevel as AlertLevel]?.text || 'text-green-700'}`}>
                     <div className={`w-2 h-2 rounded-full ${alertColors[selectedStation.alertLevel as AlertLevel]?.bg || 'bg-green-500'}`} />
                     {selectedStation.alertLevel === 'normal' ? 'Normal' :
-                     selectedStation.alertLevel === 'attention' ? 'Atenção' :
+                     selectedStation.alertLevel === 'attention' ? 'Atençêo' :
                      selectedStation.alertLevel === 'alert' ? 'Alerta' : 'Severo'}
                   </div>
                 </div>
@@ -277,7 +277,7 @@ export default function MobileAlerts() {
 
               <div className="mt-4 p-3 bg-gray-50 rounded-xl">
                 <div className="text-xs text-gray-500">
-                  Última atualização: {formatTimeAgo(selectedStation.timestamp)}
+                  Última atualizaçêo: {formatTimeAgo(selectedStation.timestamp)}
                 </div>
                 <div className="text-xs text-gray-400 mt-1">
                   ID: {selectedStation.stationId}

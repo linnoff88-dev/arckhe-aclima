@@ -1,6 +1,6 @@
 'use client'
 
-// Dados mockados para demonstração
+// Dados mockados para demonstraçêo
 const mockData = [
   { hour: '00h', value: 0.5 },
   { hour: '02h', value: 0.2 },

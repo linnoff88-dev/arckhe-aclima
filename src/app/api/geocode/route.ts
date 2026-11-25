@@ -22,14 +22,14 @@ export async function GET(request: Request) {
     )
 
     if (!response.ok) {
-      throw new Error('Erro ao buscar localização')
+      throw new Error('Erro ao buscar localizaçêo')
     }
 
     const data = await response.json()
 
     if (!data.results || data.results.length === 0) {
       return NextResponse.json(
-        { error: 'Cidade não encontrada', results: [] },
+        { error: 'Cidade nêo encontrada', results: [] },
         { status: 404 }
       )
     }
@@ -57,7 +57,7 @@ export async function GET(request: Request) {
   } catch (error) {
     console.error('Geocoding error:', error)
     return NextResponse.json(
-      { error: 'Erro ao buscar localização' },
+      { error: 'Erro ao buscar localizaçêo' },
       { status: 500 }
     )
   }

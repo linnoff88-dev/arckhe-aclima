@@ -2,16 +2,16 @@
 
 ```
 aclima/
-├── .bmad-core/                 # BMad Method (não modificar)
+├── .bmad-core/                 # BMad Method (nêo modificar)
 │   ├── agents/                 # Definições de agentes
 │   ├── tasks/                  # Templates de tarefas
 │   ├── templates/              # Templates de documentos
-│   └── core-config.yaml        # Configuração BMad
+│   └── core-config.yaml        # Configuraçêo BMad
 │
 ├── .claude/                    # Claude Code config
 │   └── commands/               # Comandos customizados
 │
-├── docs/                       # Documentação do projeto
+├── docs/                       # Documentaçêo do projeto
 │   ├── prd.md                  # Product Requirements Document
 │   ├── architecture.md         # Documento de arquitetura
 │   ├── prd/                    # PRD shards (épicos)
@@ -21,7 +21,7 @@ aclima/
 │   │   └── source-tree.md      # Este arquivo
 │   └── stories/                # User stories
 │
-├── doc/                        # Documentação original
+├── doc/                        # Documentaçêo original
 │   └── PROJETO_*.md            # Specs do projeto
 │
 ├── ref/                        # Referências
@@ -60,11 +60,11 @@ aclima/
 │       └── useWeather.ts       # Hook de dados (futuro)
 │
 ├── .gitignore                  # Arquivos ignorados pelo Git
-├── next.config.js              # Configuração Next.js
+├── next.config.js              # Configuraçêo Next.js
 ├── package.json                # Dependências
-├── postcss.config.js           # Configuração PostCSS
-├── tailwind.config.js          # Configuração Tailwind
-└── tsconfig.json               # Configuração TypeScript
+├── postcss.config.js           # Configuraçêo PostCSS
+├── tailwind.config.js          # Configuraçêo Tailwind
+└── tsconfig.json               # Configuraçêo TypeScript
 ```
 
 ## Convenções
@@ -72,7 +72,7 @@ aclima/
 ### Pastas
 - `app/` - Rotas e páginas (Next.js App Router)
 - `components/` - Componentes reutilizáveis
-- `lib/` - Código utilitário não-React
+- `lib/` - Código utilitário nêo-React
 - `types/` - Tipos TypeScript compartilhados
 - `hooks/` - Custom React hooks
 
@@ -84,7 +84,7 @@ aclima/
 
 ### Rotas
 
-| Rota | Arquivo | Descrição |
+| Rota | Arquivo | Descriçêo |
 |------|---------|-----------|
 | `/` | `app/page.tsx` | Dashboard principal |
 | `/alertas` | `app/alertas/page.tsx` | Painel de alertas |

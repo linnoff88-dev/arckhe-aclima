@@ -64,7 +64,7 @@ async function fetchOpenMeteoMultiple(
 ): Promise<WeatherData[]> {
   if (stations.length === 0) return []
 
-  // Limitar a 50 estações por chamada para não sobrecarregar
+  // Limitar a 50 estações por chamada para nêo sobrecarregar
   const maxStations = Math.min(stations.length, 50)
   const selectedStations = stations.slice(0, maxStations)
 
@@ -107,7 +107,7 @@ async function fetchOpenMeteoMultiple(
     return results.map((result, index) => {
       const station = selectedStations[index]
 
-      // Calcular precipitação acumulada
+      // Calcular precipitaçêo acumulada
       const hourlyPrecip = result.hourly?.precipitation || []
       const last24h = hourlyPrecip.slice(-24)
       const last1h = hourlyPrecip.slice(-1)

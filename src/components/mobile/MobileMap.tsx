@@ -17,7 +17,7 @@ const ALERT_COLORS = {
 
 const ALERT_LABELS = {
   normal: 'Normal',
-  attention: 'Atenção',
+  attention: 'Atençêo',
   alert: 'Alerta',
   severe: 'Severo',
 }
