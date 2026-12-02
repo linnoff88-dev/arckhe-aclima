@@ -1,7 +1,7 @@
 # AClima - Estrutura de Diretórios
 
 ```
-aclima/
+arckhe-aclima/
 ├── .bmad-core/                 # BMad Method (nêo modificar)
 │   ├── agents/                 # Definições de agentes
 │   ├── tasks/                  # Templates de tarefas

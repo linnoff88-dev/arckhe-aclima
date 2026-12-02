@@ -89,7 +89,7 @@
 ## 3. Estrutura do Projeto
 
 ```
-aclima/
+arckhe-aclima/
 ├── .bmad-core/              # BMad Method core files
 ├── .claude/                 # Claude Code configuration
 ├── docs/                    # Documentaçêo do projeto
