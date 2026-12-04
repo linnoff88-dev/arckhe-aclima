@@ -20,7 +20,7 @@ const statusColors: Record<Status, string> = {
 
 const statusLabels: Record<Status, string> = {
   normal: 'Normal',
-  attention: 'Atençêo',
+  attention: 'Atenção',
   alert: 'Alerta',
   severe: 'Severo',
 }

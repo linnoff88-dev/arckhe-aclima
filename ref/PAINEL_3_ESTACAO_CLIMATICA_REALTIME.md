@@ -1,12 +1,12 @@
-# Painel de Estaçêo Climática Realtime
+# Painel de Estação Climática Realtime
 
 ## Objetivo
-Exibir dados brutos e atualizados de uma estaçêo ou sensor específico com máxima legibilidade.
+Exibir dados brutos e atualizados de uma estação ou sensor específico com máxima legibilidade.
 
 ## Público-alvo
 - Técnicos de monitoramento
-- Manutençêo
-- Centros de operaçêo
+- Manutenção
+- Centros de operação
 
 ## Componentes Principais
 ### Indicadores Numéricos
@@ -19,9 +19,9 @@ Exibir dados brutos e atualizados de uma estaçêo ou sensor específico com má
 - Tendência recente
 - Estabilidade ou mudança rápida
 
-### Organizaçêo por Sensores
-- Visualizaçêo por zonas
-- Detecçêo rápida de falhas
+### Organização por Sensores
+- Visualização por zonas
+- Detecção rápida de falhas
 
 ## Uso no AClima
 Painel técnico para acompanhamento detalhado e confiável da rede de sensores.

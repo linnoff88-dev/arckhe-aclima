@@ -22,7 +22,7 @@ type RiskLevel = 'normal' | 'attention' | 'alert' | 'severe'
 
 const riskConfig: Record<RiskLevel, { color: string; bg: string; label: string }> = {
   normal: { color: 'text-green-700', bg: 'bg-green-500', label: 'Normal' },
-  attention: { color: 'text-yellow-700', bg: 'bg-yellow-500', label: 'Atençêo' },
+  attention: { color: 'text-yellow-700', bg: 'bg-yellow-500', label: 'Atenção' },
   alert: { color: 'text-orange-700', bg: 'bg-orange-500', label: 'Alerta' },
   severe: { color: 'text-red-700', bg: 'bg-red-500', label: 'Severo' },
 }
@@ -83,7 +83,7 @@ function EstadoPainel1Content() {
     totalRain24h: weatherData.reduce((sum, w) => sum + w.rain.last24h, 0),
   }
 
-  // Encontrar estaçêo da capital
+  // Encontrar estação da capital
   const capitalStation = weatherData.find(w =>
     w.stationName.toLowerCase().includes(stateInfo?.capital?.toLowerCase() || '')
   )
@@ -108,7 +108,7 @@ function EstadoPainel1Content() {
   const riskLevel = getRiskLevel()
   const riskPercentage = riskLevel === 'severe' ? 100 : riskLevel === 'alert' ? 75 : riskLevel === 'attention' ? 50 : 25
 
-  // Estaçêo selecionada para detalhes
+  // Estação selecionada para detalhes
   const selectedWeather = selectedStation
     ? weatherData.find(w => w.stationId === selectedStation)
     : weatherData[0]
@@ -120,7 +120,7 @@ function EstadoPainel1Content() {
         <div>
           <div className="flex items-center gap-3 mb-1">
             <h1 className="text-xl font-bold text-gray-900">
-              Estado: Situaçêo Meteorológica
+              Estado: Situação Meteorológica
             </h1>
             <StateSelector
               selectedState={selectedState}
@@ -142,7 +142,7 @@ function EstadoPainel1Content() {
             )}
           </div>
           <p className="text-sm text-gray-500">
-            Visêo integrada das estações INMET em {stateInfo?.name || selectedState}
+            Visão integrada das estações INMET em {stateInfo?.name || selectedState}
           </p>
         </div>
         <div className="flex items-center gap-4">
@@ -200,7 +200,7 @@ function EstadoPainel1Content() {
 
               {/* Header da tabela */}
               <div className="grid grid-cols-12 gap-1 px-3 py-2 text-xs font-medium text-gray-500 bg-gray-50 border-b">
-                <div className="col-span-4">Estaçêo</div>
+                <div className="col-span-4">Estação</div>
                 <div className="col-span-2 text-center">Agora</div>
                 <div className="col-span-2 text-center">1h</div>
                 <div className="col-span-2 text-center">24h</div>
@@ -211,7 +211,7 @@ function EstadoPainel1Content() {
               <div className="flex-1 overflow-auto">
                 {weatherData.length === 0 ? (
                   <div className="p-4 text-center text-gray-500">
-                    <p>Nenhuma estaçêo encontrada</p>
+                    <p>Nenhuma estação encontrada</p>
                   </div>
                 ) : (
                   weatherData.map((station) => (
@@ -254,14 +254,14 @@ function EstadoPainel1Content() {
 
             {/* Coluna 2: Gráficos e Estatísticas */}
             <div className="col-span-4 flex flex-col gap-4">
-              {/* Dados da estaçêo selecionada */}
+              {/* Dados da estação selecionada */}
               {selectedWeather && (
                 <div className="bg-white rounded-lg shadow-sm border p-4">
                   <h3 className="font-semibold text-gray-900 mb-1">
                     {selectedWeather.stationName}
                   </h3>
                   <p className="text-xs text-gray-500 mb-3">
-                    {selectedWeather.stationId} | Última atualizaçêo: {formatTimeAgo(selectedWeather.timestamp)}
+                    {selectedWeather.stationId} | Última atualização: {formatTimeAgo(selectedWeather.timestamp)}
                   </p>
 
                   <div className="grid grid-cols-2 gap-3">
@@ -426,7 +426,7 @@ function EstadoPainel1Content() {
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-yellow-500" />
-              <span>Atençêo (≥10mm/h)</span>
+              <span>Atenção (≥10mm/h)</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-orange-500" />
@@ -442,15 +442,15 @@ function EstadoPainel1Content() {
         </>
       )}
 
-      {/* Mapas de Previsêo - Seçêo Final */}
+      {/* Mapas de Previsão - Seção Final */}
       {weatherData.length > 0 && (
         <div className="mt-4 bg-white rounded-xl shadow-sm overflow-hidden">
           <div className="p-4 border-b bg-gradient-to-r from-blue-50 to-indigo-50">
             <h2 className="text-lg font-semibold text-gray-900">
-              Mapas de Previsêo - {stateInfo?.name}
+              Mapas de Previsão - {stateInfo?.name}
             </h2>
             <p className="text-sm text-gray-500 mt-1">
-              Radar de precipitaçêo e camadas meteorológicas em tempo real
+              Radar de precipitação e camadas meteorológicas em tempo real
             </p>
           </div>
           <div className="p-4">

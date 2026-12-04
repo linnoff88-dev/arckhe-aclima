@@ -62,7 +62,7 @@ const mockRegions: Region[] = [
 
 const statusConfig: Record<Status, { color: string; bg: string; label: string }> = {
   normal: { color: 'text-green-700', bg: 'bg-green-100', label: 'Normal' },
-  attention: { color: 'text-yellow-700', bg: 'bg-yellow-100', label: 'Atençêo' },
+  attention: { color: 'text-yellow-700', bg: 'bg-yellow-100', label: 'Atenção' },
   alert: { color: 'text-orange-700', bg: 'bg-orange-100', label: 'Alerta' },
   severe: { color: 'text-red-700', bg: 'bg-red-100', label: 'Severo' },
 }
@@ -73,12 +73,12 @@ export default function RegionsList() {
       <table className="w-full">
         <thead>
           <tr className="text-left text-sm text-gray-500 border-b">
-            <th className="pb-3 font-medium">Regiêo</th>
+            <th className="pb-3 font-medium">Região</th>
             <th className="pb-3 font-medium text-center">Agora</th>
             <th className="pb-3 font-medium text-center">1h</th>
             <th className="pb-3 font-medium text-center">24h</th>
             <th className="pb-3 font-medium text-center">Status</th>
-            <th className="pb-3 font-medium text-center">Atualizaçêo</th>
+            <th className="pb-3 font-medium text-center">Atualização</th>
           </tr>
         </thead>
         <tbody>

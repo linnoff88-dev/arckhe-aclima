@@ -8,7 +8,7 @@ const ForecastMaps = dynamic(() => import('./ForecastMaps'), {
   loading: () => (
     <div className="bg-white rounded-lg shadow-sm border">
       <div className="p-3 border-b bg-gray-50">
-        <h3 className="font-semibold text-gray-900">Mapas de Previsêo</h3>
+        <h3 className="font-semibold text-gray-900">Mapas de Previsão</h3>
       </div>
       <div className="aspect-video bg-gray-100 flex items-center justify-center">
         <div className="text-center">

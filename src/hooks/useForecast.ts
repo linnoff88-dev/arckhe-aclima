@@ -166,7 +166,7 @@ export const WEATHER_CODES: Record<number, { description: string; icon: string }
   71: { description: 'Neve leve', icon: '🌨️' },
   73: { description: 'Neve moderada', icon: '🌨️' },
   75: { description: 'Neve forte', icon: '🌨️' },
-  77: { description: 'Grêos de neve', icon: '🌨️' },
+  77: { description: 'Grãos de neve', icon: '🌨️' },
   80: { description: 'Pancadas de chuva leve', icon: '🌦️' },
   81: { description: 'Pancadas de chuva moderada', icon: '🌧️' },
   82: { description: 'Pancadas de chuva forte', icon: '🌧️' },

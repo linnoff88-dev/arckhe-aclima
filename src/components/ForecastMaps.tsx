@@ -53,7 +53,7 @@ const layerConfig: Record<MapLayer, {
   },
   precipitation: {
     icon: CloudRain,
-    label: 'Precipitaçêo',
+    label: 'Precipitação',
     color: 'text-gray-600 bg-white border-gray-200 hover:bg-blue-50',
     activeColor: 'text-blue-700 bg-blue-100 border-blue-300',
     owmLayer: 'precipitation_new'
@@ -247,7 +247,7 @@ export default function ForecastMaps({
     <div className={`bg-white rounded-lg shadow-sm border ${className}`}>
       {/* Header */}
       <div className="p-3 border-b bg-gray-50 flex items-center justify-between">
-        <h3 className="font-semibold text-gray-900">Mapas de Previsêo</h3>
+        <h3 className="font-semibold text-gray-900">Mapas de Previsão</h3>
         <button
           onClick={fetchRainViewerData}
           disabled={loading}
@@ -329,7 +329,7 @@ export default function ForecastMaps({
                 <span className={`ml-2 px-1.5 py-0.5 rounded text-[10px] ${
                   isPastFrame ? 'bg-blue-500' : 'bg-orange-500'
                 }`}>
-                  {isPastFrame ? 'Passado' : 'Previsêo'}
+                  {isPastFrame ? 'Passado' : 'Previsão'}
                 </span>
               </div>
             )}
@@ -346,7 +346,7 @@ export default function ForecastMaps({
               <div className="absolute inset-0 flex items-center justify-center bg-black/50 z-[1000]">
                 <div className="bg-white rounded-lg p-4 text-center max-w-sm mx-4">
                   <Lock className="h-8 w-8 text-amber-500 mx-auto mb-2" />
-                  <p className="text-gray-700 font-medium">Chave API nêo configurada</p>
+                  <p className="text-gray-700 font-medium">Chave API não configurada</p>
                   <p className="text-sm text-gray-500 mt-1">
                     Configure NEXT_PUBLIC_OWM_API_KEY no Vercel para usar esta camada
                   </p>
@@ -450,7 +450,7 @@ export default function ForecastMaps({
       {!hasOwmKey && activeLayer === 'radar' && (
         <div className="px-3 py-2 border-t bg-amber-50 text-amber-700 text-xs">
           <Lock className="h-3 w-3 inline mr-1" />
-          Para Precipitaçêo, Temperatura e Nuvens, configure <code className="bg-amber-100 px-1 rounded">NEXT_PUBLIC_OWM_API_KEY</code> no .env.local
+          Para Precipitação, Temperatura e Nuvens, configure <code className="bg-amber-100 px-1 rounded">NEXT_PUBLIC_OWM_API_KEY</code> no .env.local
         </div>
       )}
 

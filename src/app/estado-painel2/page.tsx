@@ -36,7 +36,7 @@ const alertLevelConfig: Record<AlertLevel, {
     color: 'text-yellow-600',
     bg: 'bg-yellow-50',
     border: 'border-yellow-200',
-    label: 'ATENÇêO'
+    label: 'ATENÇão'
   },
   alert: {
     icon: AlertTriangle,
@@ -75,7 +75,7 @@ function EstadoPainel2Content() {
     ? { lat: capitalEntry.latitude, lng: capitalEntry.longitude }
     : { lat: -15.7801, lng: -47.9292 }
 
-  // Encontrar estaçêo da capital
+  // Encontrar estação da capital
   const capitalStation = weatherData.find(w =>
     w.stationName.toLowerCase().includes(stateInfo?.capital?.toLowerCase() || '')
   )
@@ -181,7 +181,7 @@ function EstadoPainel2Content() {
                   </div>
                 </div>
                 <div className="text-right">
-                  <p className="text-xs text-red-500">Açêo imediata</p>
+                  <p className="text-xs text-red-500">Ação imediata</p>
                   <p className="text-xs text-red-500">necessária</p>
                 </div>
               </div>
@@ -212,13 +212,13 @@ function EstadoPainel2Content() {
                     <AlertCircle className="h-8 w-8 text-yellow-600" />
                   </div>
                   <div>
-                    <p className="text-sm text-yellow-600 font-medium">Atençêo</p>
+                    <p className="text-sm text-yellow-600 font-medium">Atenção</p>
                     <p className="text-4xl font-bold text-yellow-700">{attentionCount}</p>
                   </div>
                 </div>
                 <div className="text-right">
                   <p className="text-xs text-yellow-500">Acompanhar</p>
-                  <p className="text-xs text-yellow-500">evoluçêo</p>
+                  <p className="text-xs text-yellow-500">evolução</p>
                 </div>
               </div>
             </div>
@@ -311,7 +311,7 @@ function EstadoPainel2Content() {
             {/* Painel de Detalhes */}
             <div className="col-span-4 bg-white rounded-lg shadow-sm border overflow-hidden flex flex-col">
               <div className="p-3 border-b bg-gray-50">
-                <h2 className="font-semibold text-gray-900">Detalhes da Estaçêo</h2>
+                <h2 className="font-semibold text-gray-900">Detalhes da Estação</h2>
               </div>
 
               {selectedWeather ? (
@@ -330,14 +330,14 @@ function EstadoPainel2Content() {
                         </span>
                       </div>
                       <p className="text-gray-700">
-                        Precipitaçêo elevada detectada nesta estaçêo.
+                        Precipitação elevada detectada nesta estação.
                       </p>
                     </div>
                   )}
 
-                  {/* Estaçêo */}
+                  {/* Estação */}
                   <div className="mb-4">
-                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-1">Estaçêo INMET</h4>
+                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-1">Estação INMET</h4>
                     <div className="flex items-center gap-2">
                       <MapPin className="h-4 w-4 text-gray-400" />
                       <span className="font-medium">{selectedWeather.stationName}</span>
@@ -347,16 +347,16 @@ function EstadoPainel2Content() {
 
                   {/* Tempo */}
                   <div className="mb-4">
-                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-1">Última Atualizaçêo</h4>
+                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-1">Última Atualização</h4>
                     <div className="flex items-center gap-2">
                       <Clock className="h-4 w-4 text-gray-400" />
                       <span className="font-medium">{formatTimeAgo(selectedWeather.timestamp)}</span>
                     </div>
                   </div>
 
-                  {/* Precipitaçêo */}
+                  {/* Precipitação */}
                   <div className="mb-4">
-                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-2">Precipitaçêo</h4>
+                    <h4 className="text-xs font-medium text-gray-500 uppercase mb-2">Precipitação</h4>
                     <div className="grid grid-cols-3 gap-3">
                       <div className="bg-gray-50 rounded-lg p-3 text-center">
                         <Droplets className="h-5 w-5 text-blue-500 mx-auto mb-1" />
@@ -402,7 +402,7 @@ function EstadoPainel2Content() {
                 </div>
               ) : (
                 <div className="flex-1 flex items-center justify-center text-gray-400">
-                  <p>Selecione uma estaçêo para ver detalhes</p>
+                  <p>Selecione uma estação para ver detalhes</p>
                 </div>
               )}
             </div>
@@ -411,15 +411,15 @@ function EstadoPainel2Content() {
         </>
       )}
 
-      {/* Mapas de Previsêo - Seçêo Final */}
+      {/* Mapas de Previsão - Seção Final */}
       {weatherData.length > 0 && (
         <div className="mt-4 bg-white rounded-xl shadow-sm overflow-hidden">
           <div className="p-4 border-b bg-gradient-to-r from-blue-50 to-indigo-50">
             <h2 className="text-lg font-semibold text-gray-900">
-              Mapas de Previsêo - {stateInfo?.name}
+              Mapas de Previsão - {stateInfo?.name}
             </h2>
             <p className="text-sm text-gray-500 mt-1">
-              Radar de precipitaçêo e camadas meteorológicas em tempo real
+              Radar de precipitação e camadas meteorológicas em tempo real
             </p>
           </div>
           <div className="p-4">

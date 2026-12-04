@@ -1,18 +1,18 @@
-# Painel de Situaçêo Meteorológica Atual
+# Painel de Situação Meteorológica Atual
 
 ## Objetivo
-Fornecer uma visêo integrada e comparativa das condições meteorológicas em tempo quase real, permitindo análise rápida da situaçêo atual e das tendências.
+Fornecer uma visão integrada e comparativa das condições meteorológicas em tempo quase real, permitindo análise rápida da situação atual e das tendências.
 
 ## Público-alvo
 - Operadores
 - Analistas meteorológicos
 - Defesa Civil
-- Coordenaçêo técnica
+- Coordenação técnica
 
 ## Componentes Principais
 ### Lista de Regiões
-- Comparaçêo entre cidades/bairros
-- Indicadores: chuva atual, acumulados, risco, última atualizaçêo
+- Comparação entre cidades/bairros
+- Indicadores: chuva atual, acumulados, risco, última atualização
 
 ### Gráficos Temporais
 - Chuva ao longo do tempo
@@ -25,4 +25,4 @@ Fornecer uma visêo integrada e comparativa das condições meteorológicas em t
 - Áreas em alerta
 
 ## Uso no AClima
-Este é o painel principal do sistema, utilizado para tomada de decisêo rápida e comunicaçêo da situaçêo atual.
+Este é o painel principal do sistema, utilizado para tomada de decisão rápida e comunicação da situação atual.

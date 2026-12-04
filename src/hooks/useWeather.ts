@@ -5,7 +5,7 @@ import type { WeatherData, AlertData, CapitalSlug, StateCode } from '@/types/wea
 
 interface UseWeatherOptions {
   refreshInterval?: number // em milissegundos
-  station?: string // código da estaçêo específica
+  station?: string // código da estação específica
   capital?: CapitalSlug // slug da capital
   state?: StateCode // código do estado
 }
@@ -31,7 +31,7 @@ interface AlertsState {
 
 // Hook para dados meteorológicos
 export function useWeather(options: UseWeatherOptions = {}) {
-  const { refreshInterval = 5 * 60 * 1000, station, capital, state: stateCode } = options // 5 min padrêo
+  const { refreshInterval = 5 * 60 * 1000, station, capital, state: stateCode } = options // 5 min padrão
 
   const [state, setState] = useState<WeatherState>({
     data: [],
@@ -85,7 +85,7 @@ export function useWeather(options: UseWeatherOptions = {}) {
     fetchWeather()
   }, [fetchWeather])
 
-  // Atualizaçêo automática
+  // Atualização automática
   useEffect(() => {
     if (refreshInterval <= 0) return
 
@@ -101,7 +101,7 @@ export function useWeather(options: UseWeatherOptions = {}) {
 
 // Hook para alertas
 export function useAlerts(options: { refreshInterval?: number } = {}) {
-  const { refreshInterval = 10 * 60 * 1000 } = options // 10 min padrêo
+  const { refreshInterval = 10 * 60 * 1000 } = options // 10 min padrão
 
   const [state, setState] = useState<AlertsState>({
     data: [],
@@ -146,7 +146,7 @@ export function useAlerts(options: { refreshInterval?: number } = {}) {
     fetchAlerts()
   }, [fetchAlerts])
 
-  // Atualizaçêo automática
+  // Atualização automática
   useEffect(() => {
     if (refreshInterval <= 0) return
 
@@ -237,7 +237,7 @@ export function useStateWeather(options: { state: StateCode; refreshInterval?: n
     fetchWeather()
   }, [fetchWeather])
 
-  // Atualizaçêo automática
+  // Atualização automática
   useEffect(() => {
     if (refreshInterval <= 0) return
 

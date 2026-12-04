@@ -7,8 +7,8 @@
 - Strict mode habilitado
 - Sem uso de `any` (usar `unknown` se necessário)
 
-### 1.2 Formataçêo
-- Indentaçêo: 2 espaços
+### 1.2 Formatação
+- Indentação: 2 espaços
 - Aspas simples para strings
 - Ponto e vírgula opcional (consistente no projeto)
 - Linha máxima: 100 caracteres
@@ -62,7 +62,7 @@ function Component({ show }) {
 
 ### 2.3 Nomenclatura de Arquivos
 
-| Tipo | Padrêo | Exemplo |
+| Tipo | Padrão | Exemplo |
 |------|--------|---------|
 | Componentes | PascalCase | `StatusCard.tsx` |
 | Páginas | kebab-case (pasta) | `app/alertas/page.tsx` |
@@ -81,9 +81,9 @@ function Component({ show }) {
   w-full h-16                          // Dimensões
   p-4 mx-2                             // Espaçamento
   bg-white border border-gray-200      // Visual
-  rounded-lg shadow-sm                 // Decoraçêo
+  rounded-lg shadow-sm                 // Decoração
   hover:bg-gray-50                     // Estados
-  transition-colors                    // Animaçêo
+  transition-colors                    // Animação
 ">
 
 // ❌ Evitar - Classes desorganizadas
@@ -160,7 +160,7 @@ import StatusCard from '@/components/StatusCard'
 import { formatDate } from '@/lib/utils'
 import type { Alert } from '@/types'
 
-// 5. Estilos (se nêo usar Tailwind)
+// 5. Estilos (se não usar Tailwind)
 import styles from './Component.module.css'
 ```
 
@@ -169,7 +169,7 @@ import styles from './Component.module.css'
 ### 6.1 Formato
 
 ```
-tipo(escopo): descriçêo curta
+tipo(escopo): descrição curta
 
 Corpo opcional com mais detalhes.
 
@@ -181,19 +181,19 @@ Refs: #issue
 | Tipo | Uso |
 |------|-----|
 | `feat` | Nova funcionalidade |
-| `fix` | Correçêo de bug |
-| `docs` | Documentaçêo |
-| `style` | Formataçêo (sem mudança de lógica) |
-| `refactor` | Refatoraçêo |
+| `fix` | Correção de bug |
+| `docs` | Documentação |
+| `style` | Formatação (sem mudança de lógica) |
+| `refactor` | Refatoração |
 | `test` | Testes |
-| `chore` | Manutençêo |
+| `chore` | Manutenção |
 
 ### 6.3 Exemplos
 
 ```
 feat(dashboard): adiciona cards de status meteorológico
-fix(alertas): corrige ordenaçêo por data
-docs(readme): atualiza instruções de instalaçêo
+fix(alertas): corrige ordenação por data
+docs(readme): atualiza instruções de instalação
 ```
 
 ## 7. Testes (Futuro)

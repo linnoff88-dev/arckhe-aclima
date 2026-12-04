@@ -20,8 +20,8 @@ function mapSeverity(inmetSeverity: string): 'attention' | 'alert' | 'severe' {
 // Mapear tipo de alerta
 function mapAlertType(description: string): 'rain' | 'flood' | 'storm' | 'wind' {
   const lower = description.toLowerCase()
-  if (lower.includes('chuva') || lower.includes('precipitaçêo')) return 'rain'
-  if (lower.includes('alagamento') || lower.includes('inundaçêo')) return 'flood'
+  if (lower.includes('chuva') || lower.includes('precipitação')) return 'rain'
+  if (lower.includes('alagamento') || lower.includes('inundação')) return 'flood'
   if (lower.includes('tempestade') || lower.includes('raio')) return 'storm'
   if (lower.includes('vento') || lower.includes('vendaval')) return 'wind'
   return 'rain'
@@ -36,8 +36,8 @@ async function fetchINMETAlerts(): Promise<AlertData[]> {
 
   // Buscar avisos gerais do INMET (usando endpoint público)
   try {
-    // Nota: O INMET nêo tem uma API REST pública bem documentada para alertas
-    // Esta é uma implementaçêo exemplo que pode precisar de ajustes
+    // Nota: O INMET não tem uma API REST pública bem documentada para alertas
+    // Esta é uma implementação exemplo que pode precisar de ajustes
     // baseado na disponibilidade real da API
 
     const response = await fetch(
@@ -83,11 +83,11 @@ async function fetchINMETAlerts(): Promise<AlertData[]> {
   return alerts
 }
 
-// Se nêo conseguir da API, gerar alertas baseados nos dados meteorológicos
+// Se não conseguir da API, gerar alertas baseados nos dados meteorológicos
 async function generateAlertsFromWeather(): Promise<AlertData[]> {
   const alerts: AlertData[] = []
 
-  // Nêo tentar durante build estático
+  // Não tentar durante build estático
   if (process.env.NODE_ENV === 'production' && !process.env.VERCEL_URL) {
     return alerts
   }
@@ -167,7 +167,7 @@ export async function GET() {
     // Tentar buscar do INMET primeiro
     let alerts = await fetchINMETAlerts()
 
-    // Se nêo tiver alertas do INMET, gerar dos dados meteorológicos
+    // Se não tiver alertas do INMET, gerar dos dados meteorológicos
     if (alerts.length === 0) {
       alerts = await generateAlertsFromWeather()
     }

@@ -41,14 +41,14 @@ const statusColors = {
 const STATE_NAME_TO_CODE: Record<string, StateCode> = {
   'Acre': 'AC', 'Alagoas': 'AL', 'Amapá': 'AP', 'Amazonas': 'AM',
   'Bahia': 'BA', 'Ceará': 'CE', 'Distrito Federal': 'DF', 'Espírito Santo': 'ES',
-  'Goiás': 'GO', 'Maranhêo': 'MA', 'Mato Grosso': 'MT', 'Mato Grosso do Sul': 'MS',
+  'Goiás': 'GO', 'Maranhão': 'MA', 'Mato Grosso': 'MT', 'Mato Grosso do Sul': 'MS',
   'Minas Gerais': 'MG', 'Pará': 'PA', 'Paraíba': 'PB', 'Paraná': 'PR',
   'Pernambuco': 'PE', 'Piauí': 'PI', 'Rio de Janeiro': 'RJ', 'Rio Grande do Norte': 'RN',
   'Rio Grande do Sul': 'RS', 'Rondônia': 'RO', 'Roraima': 'RR', 'Santa Catarina': 'SC',
-  'Sêo Paulo': 'SP', 'Sergipe': 'SE', 'Tocantins': 'TO',
+  'São Paulo': 'SP', 'Sergipe': 'SE', 'Tocantins': 'TO',
 }
 
-// Funçêo para calcular distância entre dois pontos (Haversine)
+// Função para calcular distância entre dois pontos (Haversine)
 function calculateDistance(lat1: number, lon1: number, lat2: number, lon2: number): number {
   const R = 6371 // Raio da Terra em km
   const dLat = (lat2 - lat1) * Math.PI / 180
@@ -98,7 +98,7 @@ export default function WeatherDashboard() {
   const [cityWeather, setCityWeather] = useState<SearchedWeather | null>(null)
   const [cityWeatherLoading, setCityWeatherLoading] = useState(false)
 
-  // Usar estado detectado pela geolocalizaçêo quando disponível
+  // Usar estado detectado pela geolocalização quando disponível
   useEffect(() => {
     if (!selectedState && geolocation.state && !geolocation.loading) {
       setSelectedState(geolocation.state)
@@ -136,21 +136,21 @@ export default function WeatherDashboard() {
     ? { lat: capitalEntry.latitude, lng: capitalEntry.longitude }
     : { lat: -15.7801, lng: -47.9292 }
 
-  // Coordenadas da geolocalizaçêo (se disponível)
+  // Coordenadas da geolocalização (se disponível)
   const geoCoords = geolocation.latitude && geolocation.longitude
     ? { lat: geolocation.latitude, lng: geolocation.longitude }
     : null
 
-  // Coordenadas efetivas (prioridade: cidade buscada > geolocalizaçêo > capital do estado)
+  // Coordenadas efetivas (prioridade: cidade buscada > geolocalização > capital do estado)
   const effectiveCoords = selectedCity
     ? { lat: selectedCity.latitude, lng: selectedCity.longitude }
     : geoCoords || capitalCoords
 
-  // Nome da localizaçêo atual
+  // Nome da localização atual
   const locationName = selectedCity
     ? `${selectedCity.name}, ${selectedCity.state}`
     : geoCoords
-    ? 'Sua localizaçêo'
+    ? 'Sua localização'
     : capitalEntry?.name || stateInfo?.capital || stateInfo?.name
 
   // Buscar cidade
@@ -212,7 +212,7 @@ export default function WeatherDashboard() {
     }
   }
 
-  // Limpar seleçêo de cidade
+  // Limpar seleção de cidade
   const clearCitySelection = () => {
     setSelectedCity(null)
     setCityWeather(null)
@@ -220,7 +220,7 @@ export default function WeatherDashboard() {
     setSearchResults([])
   }
 
-  // Handler para seleçêo de estado
+  // Handler para seleção de estado
   const handleStateSelect = (state: StateCode) => {
     setSelectedState(state)
     clearCitySelection() // Limpa a cidade quando muda o estado
@@ -262,20 +262,20 @@ export default function WeatherDashboard() {
     if (selectedCity) {
       // Quando cidade selecionada, mostrar estações próximas (até 150km)
       const nearby = stationsWithDistance.filter(s => s.distance <= NEARBY_RADIUS_KM)
-      // Se nêo houver estações próximas, mostrar as 5 mais próximas
+      // Se não houver estações próximas, mostrar as 5 mais próximas
       return nearby.length > 0 ? nearby : stationsWithDistance.slice(0, 5)
     }
     // Sem cidade selecionada, mostrar todas ordenadas por distância da capital
     return stationsWithDistance
   }, [stationsWithDistance, selectedCity])
 
-  // Loading inicial (geolocalizaçêo + dados)
+  // Loading inicial (geolocalização + dados)
   if (geolocation.loading) {
     return (
       <div className="flex items-center justify-center h-64">
         <div className="text-center">
           <Navigation className="h-8 w-8 text-blue-500 mx-auto mb-2 animate-pulse" />
-          <p className="text-gray-500">Detectando sua localizaçêo...</p>
+          <p className="text-gray-500">Detectando sua localização...</p>
         </div>
       </div>
     )
@@ -315,7 +315,7 @@ export default function WeatherDashboard() {
         <div>
           <div className="flex items-center gap-3 mb-2">
             <h1 className="text-2xl font-bold text-gray-900">
-              Situaçêo Meteorológica
+              Situação Meteorológica
             </h1>
             <StateSelector
               selectedState={effectiveState}
@@ -326,12 +326,12 @@ export default function WeatherDashboard() {
           <div className="flex items-center gap-4 text-sm text-gray-500">
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
-              Atualizaçêo: {lastUpdate ? formatTimeAgo(lastUpdate) : 'N/A'}
+              Atualização: {lastUpdate ? formatTimeAgo(lastUpdate) : 'N/A'}
             </span>
             {geolocation.state === effectiveState && !selectedState && (
               <span className="flex items-center gap-1 text-blue-600">
                 <Navigation className="h-3 w-3" />
-                Localizaçêo detectada
+                Localização detectada
               </span>
             )}
             {weatherLoading && <Loader2 className="h-4 w-4 animate-spin" />}
@@ -541,7 +541,7 @@ export default function WeatherDashboard() {
               </div>
             )}
 
-            {/* Localizaçêo Atual (quando nêo tem cidade selecionada) */}
+            {/* Localização Atual (quando não tem cidade selecionada) */}
             {!selectedCity && (
               <div className="mt-4 p-3 bg-gray-50 rounded-lg">
                 <div className="flex items-center gap-2 text-sm text-gray-600">
@@ -577,10 +577,10 @@ export default function WeatherDashboard() {
           </div>
         </div>
 
-        {/* Coluna Direita: Mapa de Previsêo */}
+        {/* Coluna Direita: Mapa de Previsão */}
         <div className="bg-white rounded-xl shadow-sm border overflow-hidden">
           <div className="p-3 border-b bg-gradient-to-r from-blue-50 to-indigo-50">
-            <h3 className="font-semibold text-gray-900">Mapas de Previsêo - {locationName}</h3>
+            <h3 className="font-semibold text-gray-900">Mapas de Previsão - {locationName}</h3>
             <p className="text-xs text-gray-500">Radar e camadas meteorológicas em tempo real</p>
           </div>
           <div className="p-4">
@@ -622,7 +622,7 @@ export default function WeatherDashboard() {
           <table className="w-full">
             <thead>
               <tr className="text-left text-sm text-gray-500 border-b">
-                <th className="pb-3 font-medium">Estaçêo</th>
+                <th className="pb-3 font-medium">Estação</th>
                 <th className="pb-3 font-medium text-center">Distância</th>
                 <th className="pb-3 font-medium text-center">Agora</th>
                 <th className="pb-3 font-medium text-center">1h</th>
@@ -677,7 +677,7 @@ export default function WeatherDashboard() {
                     <td className="py-3 text-center">
                       <span className={`inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-medium ${colors.bg} ${colors.text}`}>
                         {station.alertLevel === 'normal' ? 'Normal' :
-                         station.alertLevel === 'attention' ? 'Atençêo' :
+                         station.alertLevel === 'attention' ? 'Atenção' :
                          station.alertLevel === 'alert' ? 'Alerta' : 'Severo'}
                       </span>
                     </td>
@@ -691,7 +691,7 @@ export default function WeatherDashboard() {
         {displayedStations.length === 0 && !weatherLoading && (
           <div className="text-center py-8 text-gray-500">
             <MapPin className="h-8 w-8 mx-auto mb-2 text-gray-400" />
-            <p>Nenhuma estaçêo encontrada {selectedCity ? `próxima de ${selectedCity.name}` : `em ${stateInfo?.name}`}</p>
+            <p>Nenhuma estação encontrada {selectedCity ? `próxima de ${selectedCity.name}` : `em ${stateInfo?.name}`}</p>
           </div>
         )}
       </div>

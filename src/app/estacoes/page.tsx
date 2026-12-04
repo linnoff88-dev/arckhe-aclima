@@ -131,7 +131,7 @@ function EstacoesContent() {
         {weatherData.length === 0 ? (
           <div className="col-span-full bg-gray-50 rounded-xl p-8 text-center">
             <Radio className="h-12 w-12 text-gray-400 mx-auto mb-4" />
-            <p className="text-gray-500">Nenhuma estaçêo encontrada em {capitalInfo.name}</p>
+            <p className="text-gray-500">Nenhuma estação encontrada em {capitalInfo.name}</p>
           </div>
         ) : (
           weatherData.map((station) => {
@@ -209,7 +209,7 @@ function EstacoesContent() {
                         <Gauge className="h-4 w-4 text-purple-500" />
                         <div>
                           <div className="text-sm font-bold">{station.pressure} hPa</div>
-                          <div className="text-xs text-gray-400">Pressêo</div>
+                          <div className="text-xs text-gray-400">Pressão</div>
                         </div>
                       </div>
                     </div>
@@ -223,7 +223,7 @@ function EstacoesContent() {
                         'bg-green-100 text-green-700'
                       }`}>
                         {station.alertLevel === 'normal' ? 'Normal' :
-                         station.alertLevel === 'attention' ? 'Atençêo' :
+                         station.alertLevel === 'attention' ? 'Atenção' :
                          station.alertLevel === 'alert' ? 'Alerta' : 'Severo'}
                       </div>
                       <div className="flex items-center gap-1 text-gray-500">
@@ -236,7 +236,7 @@ function EstacoesContent() {
                   <div className="text-center py-4 text-gray-400">
                     <XCircle className="h-8 w-8 mx-auto mb-2" />
                     <p>Sem dados disponíveis</p>
-                    <p className="text-xs">Última atualizaçêo: {formatTimeAgo(station.timestamp)}</p>
+                    <p className="text-xs">Última atualização: {formatTimeAgo(station.timestamp)}</p>
                   </div>
                 )}
               </div>
@@ -247,7 +247,7 @@ function EstacoesContent() {
 
       {/* Fonte */}
       <div className="text-center text-sm text-gray-500">
-        Dados meteorológicos: Open-Meteo API | Atualizaçêo a cada 5 minutos
+        Dados meteorológicos: Open-Meteo API | Atualização a cada 5 minutos
       </div>
     </div>
   )

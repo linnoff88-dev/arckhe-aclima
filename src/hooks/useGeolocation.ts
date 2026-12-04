@@ -56,7 +56,7 @@ function getStateFromCoordinates(lat: number, lon: number): StateCode | null {
     }
   }
 
-  // Se nêo encontrou, retornar o estado mais próximo
+  // Se não encontrou, retornar o estado mais próximo
   let closestState: StateCode = 'SP'
   let minDistance = Infinity
 
@@ -91,13 +91,13 @@ export function useGeolocation() {
       setState(prev => ({
         ...prev,
         loading: false,
-        error: 'Geolocalizaçêo nêo suportada',
+        error: 'Geolocalização não suportada',
         state: 'SP' // Default para SP
       }))
       return
     }
 
-    // Verificar permissêo
+    // Verificar permissão
     navigator.permissions?.query({ name: 'geolocation' }).then(result => {
       setState(prev => ({ ...prev, permission: result.state as any }))
 
@@ -105,13 +105,13 @@ export function useGeolocation() {
         setState(prev => ({
           ...prev,
           loading: false,
-          error: 'Permissêo negada',
+          error: 'Permissão negada',
           state: 'SP' // Default para SP
         }))
         return
       }
 
-      // Tentar obter localizaçêo
+      // Tentar obter localização
       navigator.geolocation.getCurrentPosition(
         (position) => {
           const { latitude, longitude } = position.coords
@@ -127,13 +127,13 @@ export function useGeolocation() {
           })
         },
         (error) => {
-          let errorMessage = 'Erro ao obter localizaçêo'
+          let errorMessage = 'Erro ao obter localização'
           switch (error.code) {
             case error.PERMISSION_DENIED:
-              errorMessage = 'Permissêo negada'
+              errorMessage = 'Permissão negada'
               break
             case error.POSITION_UNAVAILABLE:
-              errorMessage = 'Localizaçêo indisponível'
+              errorMessage = 'Localização indisponível'
               break
             case error.TIMEOUT:
               errorMessage = 'Tempo esgotado'
@@ -154,7 +154,7 @@ export function useGeolocation() {
         }
       )
     }).catch(() => {
-      // Fallback se permissions API nêo disponível
+      // Fallback se permissions API não disponível
       navigator.geolocation.getCurrentPosition(
         (position) => {
           const { latitude, longitude } = position.coords
@@ -173,7 +173,7 @@ export function useGeolocation() {
           setState(prev => ({
             ...prev,
             loading: false,
-            error: 'Nêo foi possível obter localizaçêo',
+            error: 'Não foi possível obter localização',
             state: 'SP'
           }))
         },

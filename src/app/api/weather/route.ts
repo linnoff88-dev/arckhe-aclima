@@ -7,7 +7,7 @@ const OPEN_METEO_API = 'https://api.open-meteo.com/v1/forecast'
 const weatherCache: Map<string, { data: WeatherData; timestamp: number }> = new Map()
 const CACHE_TTL = 5 * 60 * 1000 // 5 minutos
 
-// Calcular nível de alerta baseado em precipitaçêo
+// Calcular nível de alerta baseado em precipitação
 function calculateAlertLevel(rain1h: number, rain24h: number): 'normal' | 'attention' | 'alert' | 'severe' {
   if (rain24h >= 50 || rain1h >= 30) return 'severe'
   if (rain1h >= 20) return 'alert'
@@ -15,7 +15,7 @@ function calculateAlertLevel(rain1h: number, rain24h: number): 'normal' | 'atten
   return 'normal'
 }
 
-// Buscar dados do Open-Meteo para uma localizaçêo
+// Buscar dados do Open-Meteo para uma localização
 async function fetchOpenMeteoData(
   latitude: number,
   longitude: number,
@@ -67,7 +67,7 @@ async function fetchOpenMeteoData(
 
     const data = await response.json()
 
-    // Calcular acumulados de precipitaçêo das últimas horas
+    // Calcular acumulados de precipitação das últimas horas
     const hourlyPrecip = data.hourly?.precipitation || []
     const hourlyRain = data.hourly?.rain || []
     const hourlyTemp = data.hourly?.temperature_2m || []
@@ -76,7 +76,7 @@ async function fetchOpenMeteoData(
     // Últimas 24 horas de dados
     const last24h = hourlyPrecip.slice(-24)
     const last1h = hourlyPrecip.slice(-1)
-    const last30min = hourlyPrecip.slice(-1).map((v: number) => v / 2) // Aproximaçêo
+    const last30min = hourlyPrecip.slice(-1).map((v: number) => v / 2) // Aproximação
 
     const rain24h = last24h.reduce((sum: number, val: number) => sum + (val || 0), 0)
     const rain1h = last1h.reduce((sum: number, val: number) => sum + (val || 0), 0)
@@ -166,7 +166,7 @@ export async function GET(request: NextRequest) {
         latitude,
         longitude,
         'custom',
-        'Localizaçêo Personalizada',
+        'Localização Personalizada',
         ''
       )
 
@@ -221,7 +221,7 @@ export async function GET(request: NextRequest) {
       })
     }
 
-    // Busca por estado - retorna todas as capitais da regiêo
+    // Busca por estado - retorna todas as capitais da região
     if (stateCode && BRAZILIAN_STATES[stateCode]) {
       const stateInfo = BRAZILIAN_STATES[stateCode]
 
@@ -270,7 +270,7 @@ export async function GET(request: NextRequest) {
       })
     }
 
-    // Default: Sêo Paulo
+    // Default: São Paulo
     const defaultCapital = BRAZILIAN_CAPITALS['sao-paulo']
     const data = await fetchOpenMeteoData(
       defaultCapital.latitude,

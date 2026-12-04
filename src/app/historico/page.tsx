@@ -16,12 +16,12 @@ interface HourlyData {
   humidity: number
 }
 
-// Componente de badge de simulaçêo
+// Componente de badge de simulação
 function SimulationBadge({ className = '' }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium bg-purple-100 text-purple-700 border border-purple-200 ${className}`}>
       <FlaskConical className="h-3 w-3" />
-      Simulaçêo
+      Simulação
     </span>
   )
 }
@@ -144,7 +144,7 @@ function HistoricoContent() {
         <div>
           <div className="flex items-center gap-3 mb-1">
             <h1 className="text-2xl font-bold text-gray-900">
-              Histórico de Precipitaçêo
+              Histórico de Precipitação
             </h1>
             <CapitalSelector
               selectedCapital={selectedCapital}
@@ -233,7 +233,7 @@ function HistoricoContent() {
         <div className="bg-white rounded-xl shadow-sm p-6 border border-gray-100">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-lg font-semibold text-gray-900">
-              Precipitaçêo por Dia
+              Precipitação por Dia
             </h2>
             <span className="text-xs text-green-600 bg-green-50 px-2 py-1 rounded">Dados reais</span>
           </div>
@@ -267,7 +267,7 @@ function HistoricoContent() {
           </div>
         </div>
 
-        {/* Gráfico Mensal - SIMULAÇêO */}
+        {/* Gráfico Mensal - SIMULAÇão */}
         <div className="bg-white rounded-xl shadow-sm p-6 border border-purple-200">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-lg font-semibold text-gray-900">
@@ -294,7 +294,7 @@ function HistoricoContent() {
             })}
           </div>
           <p className="text-xs text-purple-600 mt-3 text-center">
-            Dados ilustrativos para demonstraçêo
+            Dados ilustrativos para demonstração
           </p>
         </div>
       </div>
@@ -315,7 +315,7 @@ function HistoricoContent() {
                 <th className="pb-3 font-medium text-center">Total (mm)</th>
                 <th className="pb-3 font-medium text-center">Máx. 1h (mm)</th>
                 <th className="pb-3 font-medium text-center">Temp. Média</th>
-                <th className="pb-3 font-medium text-center">Classificaçêo</th>
+                <th className="pb-3 font-medium text-center">Classificação</th>
               </tr>
             </thead>
             <tbody>
@@ -348,7 +348,7 @@ function HistoricoContent() {
         </div>
       </div>
 
-      {/* Comparativo - SIMULAÇêO */}
+      {/* Comparativo - SIMULAÇão */}
       <div className="bg-white rounded-xl shadow-sm p-6 border border-purple-200">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-lg font-semibold text-gray-900">
@@ -374,7 +374,7 @@ function HistoricoContent() {
           </div>
         </div>
         <p className="text-xs text-purple-600 mt-4 text-center">
-          Dados ilustrativos para demonstraçêo - Comparativo histórico requer integraçêo com banco de dados
+          Dados ilustrativos para demonstração - Comparativo histórico requer integração com banco de dados
         </p>
       </div>
 
@@ -386,7 +386,7 @@ function HistoricoContent() {
         </div>
         <div className="flex items-center gap-2">
           <FlaskConical className="h-4 w-4 text-purple-600" />
-          <span className="text-gray-600">Simulaçêo (dados ilustrativos)</span>
+          <span className="text-gray-600">Simulação (dados ilustrativos)</span>
         </div>
       </div>
     </div>

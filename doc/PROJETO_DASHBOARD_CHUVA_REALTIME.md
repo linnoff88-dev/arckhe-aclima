@@ -1,46 +1,46 @@
 # 📡 Projeto: Plataforma Realtime de Monitoramento de Chuvas e Alertas
 
-## 1. Visêo Geral
-Criar uma **plataforma digital com foco principal em DASHBOARD REALTIME**, dedicada ao monitoramento de chuva (volume observado e previsêo de curto prazo), geraçêo de alertas automáticos e personalizaçêo por regiêo, com distribuiçêo de notificações via **WhatsApp, Telegram e Email**.
+## 1. Visão Geral
+Criar uma **plataforma digital com foco principal em DASHBOARD REALTIME**, dedicada ao monitoramento de chuva (volume observado e previsão de curto prazo), geração de alertas automáticos e personalização por região, com distribuição de notificações via **WhatsApp, Telegram e Email**.
 
 O dashboard é o **produto central do sistema**.  
 Alertas, notificações e relatórios existem para apoiar o dashboard.
 
 ## 2. Objetivos do Projeto
 - Exibir informações meteorológicas **em tempo quase real**
-- Permitir **personalizaçêo por regiêo**
+- Permitir **personalização por região**
 - Gerar **alertas automáticos**
 - Enviar notificações multicanal
 - Garantir **confiabilidade e clareza**
 - Ser escalável e LGPD-friendly
 
 ## 3. Princípios Fundamentais
-- Dashboard nêo consome APIs externas diretamente
+- Dashboard não consome APIs externas diretamente
 - Dados atrasados devem ser exibidos como atrasados
-- Localizaçêo automática é opcional
+- Localização automática é opcional
 - Clareza > estética
-- Atualizaçêo via WebSocket/SSE
+- Atualização via WebSocket/SSE
 
 ## 4. Tipos de Usuários
 - Público geral
 - Usuário cadastrado
 - Operador/Admin
 
-## 5. Personalizaçêo por Regiêo
+## 5. Personalização por Região
 - Estado / Cidade
-- Seleçêo por mapa (raio)
-- Localizaçêo do navegador (opcional)
+- Seleção por mapa (raio)
+- Localização do navegador (opcional)
 
 ## 6. Dashboards
-### 6.1 Situaçêo Atual (Principal)
+### 6.1 Situação Atual (Principal)
 - Mapa realtime
 - Cards de status
 - Alertas ativos
 - Linha do tempo
 
 ### 6.2 Alertas
-- Alertas por regiêo
-- Nível e duraçêo
+- Alertas por região
+- Nível e duração
 
 ### 6.3 Saúde dos Dados
 - Status das fontes
@@ -52,10 +52,10 @@ Alertas, notificações e relatórios existem para apoiar o dashboard.
 - Efetividade dos alertas
 
 ## 7. Arquitetura
-Fontes → Ingestêo → Normalizaçêo → Redis → API → WebSocket → Dashboard
+Fontes → Ingestão → Normalização → Redis → API → WebSocket → Dashboard
 
 ## 8. Regras de Alerta
-- 10 mm / 30 min → Atençêo
+- 10 mm / 30 min → Atenção
 - 30 mm / 60 min → Alerta
 - 50 mm / 24h → Severo
 
@@ -67,7 +67,7 @@ Fontes → Ingestêo → Normalizaçêo → Redis → API → WebSocket → Dash
 ## 10. Privacidade
 - Opt-in
 - Opt-out
-- Exclusêo de conta
+- Exclusão de conta
 
 ## 11. Stack
 - Backend: FastAPI ou NestJS
@@ -77,10 +77,10 @@ Fontes → Ingestêo → Normalizaçêo → Redis → API → WebSocket → Dash
 
 ## 12. MVP
 - Dashboard realtime
-- Personalizaçêo por regiêo
+- Personalização por região
 - Alertas básicos
 
 ## 13. Critério de Sucesso
-- Atualizaçêo automática
+- Atualização automática
 - Clareza em menos de 10 segundos
 - Alertas confiáveis

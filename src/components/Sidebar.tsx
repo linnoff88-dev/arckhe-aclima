@@ -21,10 +21,10 @@ import {
 
 const menuItems = [
   {
-    name: 'Situaçêo Atual',
+    name: 'Situação Atual',
     href: '/',
     icon: CloudRain,
-    description: 'Visêo geral meteorológica'
+    description: 'Visão geral meteorológica'
   },
   {
     name: 'Alertas',
@@ -48,16 +48,16 @@ const menuItems = [
 
 const forecastItems = [
   {
-    name: 'Previsêo 7 Dias',
+    name: 'Previsão 7 Dias',
     href: '/previsao-7dias',
     icon: Calendar,
-    description: 'Previsêo semanal com mapas'
+    description: 'Previsão semanal com mapas'
   },
   {
-    name: 'Previsêo 16 Dias',
+    name: 'Previsão 16 Dias',
     href: '/previsao-16dias',
     icon: CalendarDays,
-    description: 'Previsêo estendida'
+    description: 'Previsão estendida'
   },
   {
     name: 'Histórico 30 Dias',
@@ -72,7 +72,7 @@ const estadoItems = [
     name: 'Painel 1',
     href: '/estado-painel1',
     icon: LayoutDashboard,
-    description: 'Situaçêo Meteorológica'
+    description: 'Situação Meteorológica'
   },
   {
     name: 'Painel 2',
@@ -84,7 +84,7 @@ const estadoItems = [
     name: 'Painel 3',
     href: '/estado-painel3',
     icon: LayoutDashboard,
-    description: 'Estaçêo Climática'
+    description: 'Estação Climática'
   },
 ]
 
@@ -156,7 +156,7 @@ export default function Sidebar() {
           })}
         </ul>
 
-        {/* Seçêo Previsões */}
+        {/* Seção Previsões */}
         {!collapsed && (
           <div className="mt-4 pt-4 border-t border-slate-700">
             <p className="px-4 text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">
@@ -193,7 +193,7 @@ export default function Sidebar() {
           })}
         </ul>
 
-        {/* Seçêo Estados (UF) */}
+        {/* Seção Estados (UF) */}
         {!collapsed && (
           <div className="mt-4 pt-4 border-t border-slate-700">
             <p className="px-4 text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">

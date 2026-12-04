@@ -2,16 +2,16 @@
 
 ```
 arckhe-aclima/
-├── .bmad-core/                 # BMad Method (nêo modificar)
+├── .bmad-core/                 # BMad Method (não modificar)
 │   ├── agents/                 # Definições de agentes
 │   ├── tasks/                  # Templates de tarefas
 │   ├── templates/              # Templates de documentos
-│   └── core-config.yaml        # Configuraçêo BMad
+│   └── core-config.yaml        # Configuração BMad
 │
 ├── .claude/                    # Claude Code config
 │   └── commands/               # Comandos customizados
 │
-├── docs/                       # Documentaçêo do projeto
+├── docs/                       # Documentação do projeto
 │   ├── prd.md                  # Product Requirements Document
 │   ├── architecture.md         # Documento de arquitetura
 │   ├── prd/                    # PRD shards (épicos)
@@ -21,7 +21,7 @@ arckhe-aclima/
 │   │   └── source-tree.md      # Este arquivo
 │   └── stories/                # User stories
 │
-├── doc/                        # Documentaçêo original
+├── doc/                        # Documentação original
 │   └── PROJETO_*.md            # Specs do projeto
 │
 ├── ref/                        # Referências
@@ -60,11 +60,11 @@ arckhe-aclima/
 │       └── useWeather.ts       # Hook de dados (futuro)
 │
 ├── .gitignore                  # Arquivos ignorados pelo Git
-├── next.config.js              # Configuraçêo Next.js
+├── next.config.js              # Configuração Next.js
 ├── package.json                # Dependências
-├── postcss.config.js           # Configuraçêo PostCSS
-├── tailwind.config.js          # Configuraçêo Tailwind
-└── tsconfig.json               # Configuraçêo TypeScript
+├── postcss.config.js           # Configuração PostCSS
+├── tailwind.config.js          # Configuração Tailwind
+└── tsconfig.json               # Configuração TypeScript
 ```
 
 ## Convenções
@@ -72,7 +72,7 @@ arckhe-aclima/
 ### Pastas
 - `app/` - Rotas e páginas (Next.js App Router)
 - `components/` - Componentes reutilizáveis
-- `lib/` - Código utilitário nêo-React
+- `lib/` - Código utilitário não-React
 - `types/` - Tipos TypeScript compartilhados
 - `hooks/` - Custom React hooks
 
@@ -84,7 +84,7 @@ arckhe-aclima/
 
 ### Rotas
 
-| Rota | Arquivo | Descriçêo |
+| Rota | Arquivo | Descrição |
 |------|---------|-----------|
 | `/` | `app/page.tsx` | Dashboard principal |
 | `/alertas` | `app/alertas/page.tsx` | Painel de alertas |

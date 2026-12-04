@@ -2,7 +2,7 @@
 
 ## Frontend
 
-| Tecnologia | Versêo | Descriçêo |
+| Tecnologia | Versão | Descrição |
 |------------|--------|-----------|
 | **Next.js** | 14.x | Framework React com App Router |
 | **React** | 18.x | Biblioteca de UI |
@@ -12,7 +12,7 @@
 
 ## Backend (Planejado)
 
-| Tecnologia | Versêo | Descriçêo |
+| Tecnologia | Versão | Descrição |
 |------------|--------|-----------|
 | **Next.js API Routes** | 14.x | Serverless functions |
 | **PostgreSQL** | 15.x | Banco de dados relacional |
@@ -32,12 +32,12 @@
 | Ferramenta | Uso |
 |------------|-----|
 | **ESLint** | Linting |
-| **Prettier** | Formataçêo |
+| **Prettier** | Formatação |
 | **npm** | Gerenciador de pacotes |
 
 ## Mapas (Planejado)
 
-| Opçêo | Descriçêo |
+| Opção | Descrição |
 |-------|-----------|
 | **Leaflet** | Open source, gratuito |
 | **MapBox** | Mais recursos, freemium |
