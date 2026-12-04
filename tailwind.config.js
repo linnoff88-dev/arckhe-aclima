@@ -10,7 +10,7 @@ module.exports = {
       colors: {
         // Status colors for alerts
         'status-normal': '#22c55e',    // green-500
-        'status-attention': '#eab308', // yellow-500
+        'status-attention': '#6c67bd', // yellow-500
         'status-alert': '#f97316',     // orange-500
         'status-severe': '#ef4444',    // red-500
       },
