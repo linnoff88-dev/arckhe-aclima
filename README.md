@@ -1,10 +1,10 @@
-[![arckhe-aclima — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-aclima/)
+[![arckhe-aclima — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
 
 # arckhe-aclima — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-aclima/
+**URL:** https://linnoff88-dev.github.io/arckhe-aclima/guia/
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-aclima/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-aclima)
 
 ---
