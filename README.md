@@ -1,27 +1,32 @@
-[![arckhe-aclima — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
-
 # arckhe-aclima — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-aclima](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-aclima/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-aclima/guia/](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
-| `ref/` | Conteúdo publicado |
-| `src/` | Conteúdo publicado |
+- `doc`
+- `docs`
+- `guia`
+- `next-env.d.ts`
+- `next.config.js`
+- `node_modules`
+- `package-lock.json`
+- `package.json`
+- `postcss.config.js`
+- `ref`
+- `src`
+- `tailwind.config.js`
 
-## Navegação
+## Na mesma família (N9)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-aclima/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-aclima)
+Outros projetos do núcleo **N9** — Verticais de negócio / atendimento (atende-*, reserva-*):
+
+- [visagismo-b](https://linnoff88-dev.github.io/arckhe-visagismo-b/guia/)
+- [alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/)
+- [atende-leads](https://linnoff88-dev.github.io/arckhe-atende-leads/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-aclima](https://github.com/linnoff88-dev/arckhe-aclima)
+ARCKHÉ AI · [arckhe-aclima](https://github.com/linnoff88-dev/arckhe-aclima)
